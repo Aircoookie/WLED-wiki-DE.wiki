@@ -2,9 +2,9 @@
 
 ### Grundlagen
 [Binäre Installation](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren)
-[FAQ] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/FAQ)
-[Schnellstart] (https://github.com/Aircoookie/WLED-wiki-DE/wiki)
-[Einstellungen] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Einstellungen)
+[FAQ](https://github.com/Aircoookie/WLED-wiki-DE/wiki/FAQ)
+[Schnellstart](https://github.com/Aircoookie/WLED-wiki-DE/wiki)
+[Einstellungen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Einstellungen)
 
 ### Eigenschaften
 [Liste der Effekte und Paletten] (https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes)
