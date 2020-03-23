@@ -1,0 +1,39 @@
+##Linkziele werden gerade noch angepasst!
+
+### Grundlagen
+[Binäre Installation] (https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary)
+[FAQ] (https://github.com/Aircoookie/WLED/wiki/FAQ)
+[Schnellstart] (https://github.com/Aircoookie/WLED/wiki)
+[Einstellungen] (https://github.com/Aircoookie/WLED/wiki/Settings)
+
+### Eigenschaften
+[Liste der Effekte und Paletten] (https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes)
+[Makros] (https://github.com/Aircoookie/WLED/wiki/Macros)
+[Voreinstellungen] (https://github.com/Aircoookie/WLED/wiki/Presets)
+[Segmente] (https://github.com/Aircoookie/WLED/wiki/Segments)
+[Webserver-Sitemap] (https://github.com/Aircoookie/WLED/wiki/Subpages)
+
+### Schnittstellen
+[Blynk] (https://github.com/Aircoookie/WLED/wiki/Blynk)
+[DMX-Ausgabe] (https://github.com/Aircoookie/WLED/wiki/DMX-Output)
+[E1.31 (DMX)] (https://github.com/Aircoookie/WLED/wiki/E1.31-DMX)
+[UDP Realtime] (https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control)
+[HTTP Request API] (https://github.com/Aircoookie/WLED/wiki/HTTP-request-API)
+[Infrarot] (https://github.com/Aircoookie/WLED/wiki/Infrared-Control)
+[JSON-API] (https://github.com/Aircoookie/WLED/wiki/JSON-API)
+[MQTT] (https://github.com/Aircoookie/WLED/wiki/MQTT)
+[Philips Hue Sync] (https://github.com/Aircoookie/WLED/wiki/Philips-hue-sync)
+[WLED UDP-Synchronisierung] (https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices- (UDP-Notifier))
+
+### Erweitert
+[Kompatible Hardware] (https://github.com/Aircoookie/WLED/wiki/Compatible-hardware)
+[Kompatible Software] (https://github.com/Aircoookie/WLED/wiki/Compatible-software)
+[Home Automation-Konfigurationen] (https://github.com/Aircoookie/WLED/wiki/Home-Automation-systems)
+[Hinzufügen benutzerdefinierter Funktionen] (https://github.com/Aircoookie/WLED/wiki/Add-own-functionality)
+[Fernzugriff und IFTTT] (https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)
+[Sicherheit] (https://github.com/Aircoookie/WLED/wiki/Security)
+
+### Links
+[Android App] (https://play.google.com/store/apps/details?id=com.aircoookie.WLED)
+[Binärdateien und Releases] (https://github.com/Aircoookie/WLED/releases)
+[Mitwirkende und Credits] (https://github.com/Aircoookie/WLED/wiki/Contributors-&-About)
