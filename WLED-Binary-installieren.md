@@ -22,7 +22,7 @@ Wenn auf esptool.py "Verbinden ..." angezeigt wird, müssen Sie bei einigen ESP3
 esptool.py erase_flash
 ```
 
-### Flashing Methode 2: Tool [ESP Home Flasher] (https://github.com/esphome/esphome-flasher/releases)
+### Flashing Methode 2: Tool [ESP Home Flasher](https://github.com/esphome/esphome-flasher/releases)
 
 Dies ist ein GUI-basiertes Tool, das von einigen Benutzern als einfacher zu verwenden als esptool empfohlen wird.
 Bei einigen ESP32-Boards müssen Sie nach dem Hochladen möglicherweise einige Tasten drücken:
