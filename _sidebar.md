@@ -17,12 +17,12 @@
 [Blynk](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Blynk)
 [DMX-Ausgabe](https://github.com/Aircoookie/WLED-wiki-DE/wiki/DMX-Ausgabe)
 [E1.31 (DMX)](https://github.com/Aircoookie/WLED-wiki-DE/wiki/E1.31-DMX)
-[UDP Realtime] (https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control)
-[HTTP Request API] (https://github.com/Aircoookie/WLED/wiki/HTTP-request-API)
-[Infrarot] (https://github.com/Aircoookie/WLED/wiki/Infrared-Control)
-[JSON-API] (https://github.com/Aircoookie/WLED/wiki/JSON-API)
-[MQTT] (https://github.com/Aircoookie/WLED/wiki/MQTT)
-[Philips Hue Sync] (https://github.com/Aircoookie/WLED/wiki/Philips-hue-sync)
+[UDP Realtime](https://github.com/Aircoookie/WLED-wiki-DE/wiki/UDP-Echtzeit-Steuerung)
+[HTTP Request API](https://github.com/Aircoookie/WLED-wiki-DE/wiki/HTTP-Anfrage-API)
+[Infrarot](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Infrarotsteuerung)
+[JSON-API](https://github.com/Aircoookie/WLED-wiki-DE/wiki/JSON-API)
+[MQTT](https://github.com/Aircoookie/WLED-wiki-DE/wiki/MQTT)
+[Philips Hue Sync](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Philips-Hue-Sync)
 [WLED UDP-Synchronisierung] (https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices- (UDP-Notifier))
 
 ### Erweitert
