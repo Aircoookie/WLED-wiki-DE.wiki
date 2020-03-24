@@ -54,7 +54,7 @@ Methode 1: Aktualisieren Sie das neue Update wie eine Neuinstallation (siehe obe
 Methode 2: Die Software verfügt über eine integrierte OTA-Software-Update-Funktion.
 Zuerst müssen Sie es aktivieren, indem Sie im Einstellungsmenü die richtige OTA-Passphrase (Standard: "wledota") eingeben.
 Entfernen Sie das Häkchen im Kontrollkästchen "OTA gesperrt". Speichern Sie dann die Einstellungen und starten Sie das ESP neu.
-Anschließend können Sie in den Sicherheitseinstellungen "Manuelles OTA-Update" auswählen und eine [Release-Binärdatei] hochladen (https://github.com/Aircoookie/WLED/releases).
+Anschließend können Sie in den Sicherheitseinstellungen "Manuelles OTA-Update" auswählen und eine [Release-Binärdatei] (https://github.com/Aircoookie/WLED/releases) hochladen.
 Nachdem Sie fertig sind, wird empfohlen, die OTA-Funktion erneut zu sperren.
 Aktivieren Sie dazu das Kontrollkästchen erneut (Sie können die Passphrase ändern, indem Sie jetzt eine neue eingeben). Starten Sie neu.
 Wenn Sie jetzt versuchen, auf die Aktualisierungsseite zuzugreifen, sollte die Meldung "OTA-Sperre aktiv" angezeigt werden.
