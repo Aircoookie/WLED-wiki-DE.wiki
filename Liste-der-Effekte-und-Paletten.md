@@ -1,7 +1,7 @@
 ### Auswirkungen
 
 | EffectID | Name | Beschreibung | Intensitätsregler-Effekt
-| ---: | --- | --- | --- ---.
+| ---: | --- | --- | --- ---
 | 0 | Fest | Feste Primärfarbe auf allen LEDs <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_0.gif) | -
 | 1 | Blink | Blinkt zwischen Primär- und Sekundärfarbe <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_1.gif) | Arbeitszyklus des Blinkens
 | 2 | Atme | Primärfarbe wechselt zwischen dunkel und hell <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_2.gif) | - -
