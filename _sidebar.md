@@ -1,7 +1,7 @@
 ##Linkziele werden gerade noch angepasst!
 
 ### Grundlagen
-[Binäre Installation](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren)  
+[Binary installieren](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren)  
 [FAQ](https://github.com/Aircoookie/WLED-wiki-DE/wiki/FAQ)  
 [Schnellstart](https://github.com/Aircoookie/WLED-wiki-DE/wiki)  
 [Einstellungen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Einstellungen)  
