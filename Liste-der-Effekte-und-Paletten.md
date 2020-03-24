@@ -3,59 +3,59 @@
 | EffectID | Name | Beschreibung | Intensitätsregler-Effekt
 | ---: | --- | --- | ---
 | 0 | Voll | Volle Primärfarbe auf allen LEDs <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_0.gif) | -
-| 1 | Blink | Blinkt zwischen Primär- und Sekundärfarbe <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_1.gif) | Arbeitszyklus des Blinkens
-| 2 | Atme | Primärfarbe wechselt zwischen dunkel und hell <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_2.gif) | - -
+| 1 | Blink | Blinkt zwischen Primär- und Sekundärfarbe <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_1.gif) | Arbeitszyklus des Blinkens
+| 2 | Atme | Primärfarbe wechselt zwischen dunkel und hell <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_2.gif) | - -
 | 3 | Wischen | Schaltet zwischen primären und sekundären LEDs um, wechselt nacheinander von Anfang bis Ende <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_3.gif) | Glätte
-| 4 | Zufällig abwischen | Wie Wipe, verwendet jedoch zufällige Farben <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_4.gif) | Glätte
-| 5 | Zufällige Farben | Wendet eine neue zufällige Farbe auf alle LEDs an <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_5.gif) | Dauer des Verblassens zwischen den Farben
+| 4 | Zufällig abwischen | Wie Wipe, verwendet jedoch zufällige Farben <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_4.gif) | Glätte
+| 5 | Zufällige Farben | Wendet eine neue zufällige Farbe auf alle LEDs an <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_5.gif) | Dauer des Verblassens zwischen den Farben
 | 6 | Sweep | Schaltet zwischen primären und sekundären LEDs um und wechselt die LEDs nacheinander. Beginnen Sie mit dem Starten. <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_6.gif ) | Glätte
 | 7 | Dynamisch | Setzt jede LED auf eine zufällige Farbe <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_7.gif) | 0-127: Einzelne LED einstellen 128-255: Alle LEDs einstellen
-| 8 | Colorloop | Durchlaufen Sie alle LEDs durch die Regenbogenfarben <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_8.gif) | 0-127: Pastellfarben 128-255: Gesättigte Farben
-| 9 | Regenbogen | Zeigt Regenbogenfarben entlang des gesamten Streifens an <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_9.gif) | Anzahl der Regenbogen
-| 10 | Scannen | Ein einzelnes primärfarbenes Licht wandert zwischen Anfang und Ende <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_10.gif) | Punktgröße scannen
-| 11 | Dual Scan | Wie Scan, verwendet jedoch zwei Lichter, die an beiden Enden beginnen. <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_11.gif) | Punktgröße scannen
-| 12 | Verblassen | Überblendet reibungslos zwischen Primär- und Sekundärfarbe <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_12.gif) | - -
-| 13 | Theater | Muster aus einer beleuchteten und zwei nicht beleuchteten LEDs mit <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_13.gif) | Lichteinfall
-| 14 | Theater Regenbogen | Wie Chase, verwendet jedoch die Farben des Regenbogens <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_14.gif) | - -
-| 15 | Laufen | Sinuswellen scrollen <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_15.gif) | Wellenlänge
-| 16 | Säge | Scrollen von Sägezahnwellen <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_16.gif) | Wellenlänge
-| 17 | Funkeln | Zufällige LEDs leuchten in der Primärfarbe mit Sekundärfarbe als Hintergrund und schalten alles aus <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_17.gif) | Anzahl der LEDs, die aufleuchten
-| 18 | Auflösen | Füllt LEDs mit Primär in zufälliger Reihenfolge und dann wieder aus <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_18.gif) | Auflösungsrate
-| 19 | Rnd auflösen | Füllt LEDs mit zufälligen Farben in zufälliger Reihenfolge und dann wieder aus <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_19.gif) | Auflösungsrate
-| 20 | Funkeln | Einzelne zufällige LEDs leuchten für kurze Zeit in der Primärfarbe, die Sekundärfarbe ist Hintergrund <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_20.gif ) | - -
+| 8 | Colorloop | Durchlaufen Sie alle LEDs durch die Regenbogenfarben <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_8.gif) | 0-127: Pastellfarben 128-255: Gesättigte Farben
+| 9 | Regenbogen | Zeigt Regenbogenfarben entlang des gesamten Streifens an <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_9.gif) | Anzahl der Regenbogen
+| 10 | Scannen | Ein einzelnes primärfarbenes Licht wandert zwischen Anfang und Ende <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_10.gif) | Punktgröße scannen
+| 11 | Dual Scan | Wie Scan, verwendet jedoch zwei Lichter, die an beiden Enden beginnen. <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_11.gif) | Punktgröße scannen
+| 12 | Verblassen | Überblendet reibungslos zwischen Primär- und Sekundärfarbe <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_12.gif) | - -
+| 13 | Theater | Muster aus einer beleuchteten und zwei nicht beleuchteten LEDs mit <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_13.gif) | Lichteinfall
+| 14 | Theater Regenbogen | Wie Chase, verwendet jedoch die Farben des Regenbogens <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_14.gif) | - -
+| 15 | Laufen | Sinuswellen scrollen <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_15.gif) | Wellenlänge
+| 16 | Säge | Scrollen von Sägezahnwellen <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_16.gif) | Wellenlänge
+| 17 | Funkeln | Zufällige LEDs leuchten in der Primärfarbe mit Sekundärfarbe als Hintergrund und schalten alles aus <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_17.gif) | Anzahl der LEDs, die aufleuchten
+| 18 | Auflösen | Füllt LEDs mit Primär in zufälliger Reihenfolge und dann wieder aus <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_18.gif) | Auflösungsrate
+| 19 | Rnd auflösen | Füllt LEDs mit zufälligen Farben in zufälliger Reihenfolge und dann wieder aus <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_19.gif) | Auflösungsrate
+| 20 | Funkeln | Einzelne zufällige LEDs leuchten für kurze Zeit in der Primärfarbe, die Sekundärfarbe ist Hintergrund <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_20.gif ) | - -
 | 21 | Dark Sparkle | Alle LEDs leuchten in der Primärfarbe, einzelne zufällige LEDs erlöschen für kurze Zeit <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_21. gif) | - -
-| 22 | Funkeln + | Alle LEDs leuchten in der Primärfarbe, mehrere zufällige LEDs erlöschen für kurze Zeit <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_22. gif) | - -
-| 23 | Blitz | Alle LEDs leuchten in der Sekundärfarbe, alle LEDs blinken in einem einzigen kurzen Burst in der Primärfarbe <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/ FX_23.gif) | - -
-| 24 | Strobe Rainbow | Wie Strobe radelt durch den Regenbogen <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_24.gif) | - -
-| 25 | Mega Strobe | Alle LEDs leuchten in der Sekundärfarbe, alle LEDs blinken in mehreren kurzen Blitzen in der Primärfarbe <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_25 .gif) | - -
-| 26 | Blink Regenbogen | Wie Blinken, Radfahren durch den Regenbogen <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_26.gif) | Blink-Arbeitszyklus
-| 27 | Android | Abschnitt unterschiedlicher Länge läuft <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_27.gif) | Maximale Abschnittslänge
-| 28 | Chase | 2 LEDs in Primärfarbe laufen auf Sekundärfarben <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_28.gif) | Größe des Verfolgers
-| 29 | Chase Random | Wie Chase, hinterlässt jedoch Spuren zufälliger Farben <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_29.gif) | Größe des Verfolgers
-| 30 | Chase Rainbow | Wie 28, hinterlässt aber Spuren des Regenbogens <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_30.gif) | Größe des Verfolgers
-| 31 | Chase Flash | 2 LEDs blinken in Sekundärfarbe, während der Rest in Primärfarbe leuchtet. Die blinkenden LEDs wandern von Anfang bis Ende <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_31.gif) | - -
-| 32 | Chase Flash Rnd | Wie Chase Flash, aber die 2 LEDs blinken in zufälligen Farben und hinterlassen eine zufällige Farbe <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_32. gif) | - -
-| 33 | Regenbogenläufer | Wie Chase, aber die 2 LEDs leuchten in Regenbogenfarben und hinterlassen eine Primärfarbspur <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_33). gif) | Größe des Verfolgers
-| 34 | Bunt | Verschieben des Rot-Bernstein-Grün-Blau-Musters <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_34.gif) | 0-127: Pastellfarben 128-255: Gesättigte Farben
-| 35 | Ampel | Emuliert eine Ampel <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_35.gif) | - -
-| 36 | Sweep Random | Wie Sweep, verwendet jedoch zufällige Farben <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_36.gif) | Glätte
-| 37 | Laufen 2 | Das Muster von n primären und n sekundären LEDs bewegt sich entlang des Streifens <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_37.gif) | Anzahl der LEDs leuchtet / leuchtet nicht
-| 38 | Rot & Blau | Läuft 2, verwendet aber immer Rot und Blau <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_38.gif) | Anzahl der LEDs leuchtet / leuchtet nicht
-| 39 | Stream | Flush-Bänder mit zufälligen Farbtönen entlang der Zeichenfolge <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_39.gif) | Breite jedes Bandes (niedriger ist breiter)
-| 40 | Scanner | Der Punkt bewegt sich zwischen den Enden und hinterlässt eine verblassende Spur <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_40.gif) | Fade-Rate
-| 41 | Leuchtturm | Der Punkt bewegt sich von Anfang bis Ende und hinterlässt eine verblassende Spur <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_41.gif) | Fade-Rate
-| 42 | Feuerwerk | Zufällige Farbkleckse leuchten auf und verblassen dann wieder <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_42.gif) | Menge Feuerwerk
-| 43 | Regen | Wie Feuerwerk, aber die Blobs bewegen sich <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_43.gif) | Amout des Regens
-| 44 | Frohe Weihnachten | Läuft 2, verwendet jedoch immer Rot und Grün <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_44.gif) | Anzahl der LEDs leuchtet / leuchtet nicht
-| 45 | Feuer flackert | LEDs flackern zufällig <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_45.gif) | Flackernde Intensität
-| 46 | Farbverlauf | Verschiebt einen Sättigungsgradienten der Primärfarbe entlang des Streifens <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_46.gif) | Verlaufsbreite
-| 47 | Laden | Verschiebt ein Sägezahnmuster entlang des Streifens <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_47.gif) | Breite
+| 22 | Funkeln + | Alle LEDs leuchten in der Primärfarbe, mehrere zufällige LEDs erlöschen für kurze Zeit <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_22. gif) | - -
+| 23 | Blitz | Alle LEDs leuchten in der Sekundärfarbe, alle LEDs blinken in einem einzigen kurzen Burst in der Primärfarbe <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/ FX_23.gif) | - -
+| 24 | Strobe Rainbow | Wie Strobe radelt durch den Regenbogen <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_24.gif) | - -
+| 25 | Mega Strobe | Alle LEDs leuchten in der Sekundärfarbe, alle LEDs blinken in mehreren kurzen Blitzen in der Primärfarbe <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_25 .gif) | - -
+| 26 | Blink Regenbogen | Wie Blinken, Radfahren durch den Regenbogen <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_26.gif) | Blink-Arbeitszyklus
+| 27 | Android | Abschnitt unterschiedlicher Länge läuft <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_27.gif) | Maximale Abschnittslänge
+| 28 | Chase | 2 LEDs in Primärfarbe laufen auf Sekundärfarben <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_28.gif) | Größe des Verfolgers
+| 29 | Chase Random | Wie Chase, hinterlässt jedoch Spuren zufälliger Farben <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_29.gif) | Größe des Verfolgers
+| 30 | Chase Rainbow | Wie 28, hinterlässt aber Spuren des Regenbogens <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_30.gif) | Größe des Verfolgers
+| 31 | Chase Flash | 2 LEDs blinken in Sekundärfarbe, während der Rest in Primärfarbe leuchtet. Die blinkenden LEDs wandern von Anfang bis Ende <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_31.gif) | - -
+| 32 | Chase Flash Rnd | Wie Chase Flash, aber die 2 LEDs blinken in zufälligen Farben und hinterlassen eine zufällige Farbe <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_32. gif) | - -
+| 33 | Regenbogenläufer | Wie Chase, aber die 2 LEDs leuchten in Regenbogenfarben und hinterlassen eine Primärfarbspur <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_33). gif) | Größe des Verfolgers
+| 34 | Bunt | Verschieben des Rot-Bernstein-Grün-Blau-Musters <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_34.gif) | 0-127: Pastellfarben 128-255: Gesättigte Farben
+| 35 | Ampel | Emuliert eine Ampel <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_35.gif) | - -
+| 36 | Sweep Random | Wie Sweep, verwendet jedoch zufällige Farben <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_36.gif) | Glätte
+| 37 | Laufen 2 | Das Muster von n primären und n sekundären LEDs bewegt sich entlang des Streifens <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_37.gif) | Anzahl der LEDs leuchtet / leuchtet nicht
+| 38 | Rot & Blau | Läuft 2, verwendet aber immer Rot und Blau <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_38.gif) | Anzahl der LEDs leuchtet / leuchtet nicht
+| 39 | Stream | Flush-Bänder mit zufälligen Farbtönen entlang der Zeichenfolge <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_39.gif) | Breite jedes Bandes (niedriger ist breiter)
+| 40 | Scanner | Der Punkt bewegt sich zwischen den Enden und hinterlässt eine verblassende Spur <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_40.gif) | Fade-Rate
+| 41 | Leuchtturm | Der Punkt bewegt sich von Anfang bis Ende und hinterlässt eine verblassende Spur <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_41.gif) | Fade-Rate
+| 42 | Feuerwerk | Zufällige Farbkleckse leuchten auf und verblassen dann wieder <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_42.gif) | Menge Feuerwerk
+| 43 | Regen | Wie Feuerwerk, aber die Blobs bewegen sich <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_43.gif) | Amout des Regens
+| 44 | Frohe Weihnachten | Läuft 2, verwendet jedoch immer Rot und Grün <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_44.gif) | Anzahl der LEDs leuchtet / leuchtet nicht
+| 45 | Feuer flackert | LEDs flackern zufällig <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_45.gif) | Flackernde Intensität
+| 46 | Farbverlauf | Verschiebt einen Sättigungsgradienten der Primärfarbe entlang des Streifens <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_46.gif) | Verlaufsbreite
+| 47 | Laden | Verschiebt ein Sägezahnmuster entlang des Streifens <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_47.gif) | Breite
 | 48 | Polizei | Ein roter und ein blauer Punkt laufen | Größe der Punkte
 | 49 | Polizei Alle | Zwei Bereiche, einer rot und einer blau - -
 | 50 | Zwei Punkte | Wie die Polizei, aber mit benutzerdefinierten Farben Größe der Punkte
 | 51 | Zwei Bereiche | Wie Police All, aber mit benutzerdefinierten Farben - -
 | 51 | Zwei Bereiche | Wie Police All, aber mit benutzerdefinierten Farben - -
-| 52 | Zirkus | Muster von sekundären, roten und weißen <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_52.gif) | Breite des Musters
+| 52 | Zirkus | Muster von sekundären, roten und weißen <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_52.gif) | Breite des Musters
 | 53 | Halloween | Läuft 2, verwendet aber immer Orange und Lila <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_53.gif) | Anzahl der LEDs leuchtet / leuchtet nicht
 | 54 | Tri Chase | Wie Chase, aber mit 3 Farben <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_54.gif) | Breite des Musters
 | 55 | Tri Wipe | Wie Wipe, schaltet jedoch LEDs als "dritte Farbe" aus <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_55.gif) | - -
