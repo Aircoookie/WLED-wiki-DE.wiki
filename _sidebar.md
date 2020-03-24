@@ -8,7 +8,7 @@
 
 ### Eigenschaften
 [Liste der Effekte und Paletten] (https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes)
-[Makros] (https://github.com/Aircoookie/WLED/wiki/Macros)
+[Makros] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Makros)
 [Voreinstellungen] (https://github.com/Aircoookie/WLED/wiki/Presets)
 [Segmente] (https://github.com/Aircoookie/WLED/wiki/Segments)
 [Webserver-Sitemap] (https://github.com/Aircoookie/WLED/wiki/Subpages)
