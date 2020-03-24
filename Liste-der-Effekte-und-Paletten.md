@@ -74,14 +74,14 @@
 | 69 | Fill Noise | Rauschmuster <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_69.gif) | -
 | 70 | Noise 1 | Schnelles Rauschverschiebungsmuster <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_70.gif) | -
 | 71 | Noise 2 | Schnelles Rauschverschiebungsmuster <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_71.gif) | -
-| 72 | Lärm 3 | Rauschverschiebungsmuster <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_72.gif) | - -
-| 73 | Lärm 4 | Rauschfunkenmuster <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_73.gif) | - -
-| 74 | Colortwinkle | LEDs leuchten zufällig in zufälligen Farben und erlöschen wieder <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_74.gif) | Funkelrate
-| 75 | See | Ruhige Palette winkt <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_75.gif) | - -
-| 76 | Meteor | Die Primärfarbe erzeugt eine Spur zufällig abfallender Farben <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_76.gif) | Fade-Rate
-| 77 | Glatter Meteor | Reibungslos animierter Meteor <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_77.gif) | Fade-Rate
-| 78 | Eisenbahn | Zeigt Primär- und Sekundärfarbe auf abwechselnden LEDs an. Alle LEDs verblassen in ihrer entgegengesetzten Farbe und wieder zurück <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_78.gif) | Arbeitszyklus des Überblendungsübergangs
-| 79 | Welligkeit | Effekt, der zufälligen Wasserwellen ähnelt <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_79.gif) | Rate der neuen Wellen
+| 72 | Noise 3 | Rauschverschiebungsmuster <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_72.gif) | -
+| 73 | Noise 4 | Noise Sparkle-Muster <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_73.gif) | -
+| 74 | Colortwinkle | LEDs leuchten zufällig in zufälligen Farben und erlöschen wieder <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_74.gif) | Funkel-Rate
+| 75 | See | Ruhige Palette Welle <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_75.gif) | -
+| 76 | Meteor | Die Primärfarbe erzeugt eine Spur zufällig abfallender Farben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_76.gif) | Fade-Rate
+| 77 | Glatter Meteor | Reibungslos animierter Meteor <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_77.gif) | Fade-Rate
+| 78 | Eisenbahn | Zeigt Primär- und Sekundärfarbe auf abwechselnden LEDs an. Alle LEDs verblassen in ihrer entgegengesetzten Farbe und wieder zurück <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_78.gif) | Arbeitszyklus des Überblendungsübergangs
+| 79 | Welligkeit | Effekt, der zufälligen Wasserwellen ähnelt <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_79.gif) | Rate der neuen Wellen
 | 80 | Twinklefox | FastLED sanftes Funkeln mit langsamem Ein- / Ausblenden <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_80.gif) | Dichte
 | 81 | Twinklecat | Funkeln mit schnellem Ein- / Ausschalten <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_81.gif) | Dichte
 | 82 | Halloween Augen | Ein Paar blinkender Augen in zufälligen Abständen entlang des Streifens <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_82.gif) | Verblassender Rade der Augen
