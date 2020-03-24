@@ -93,16 +93,16 @@
 | 88 | Kerze | Flackern ähnlich einer Kerzenflamme | Intensität des Flackerns
 | 89 | Feuerwerk Starburst | Explodierendes mehrfarbiges Feuerwerk | Fragmentanzahl
 | 90 | Feuerwerk 1D | eindimensionales Feuerwerk mit Fackel | Feuerseite
-| 91 | Bouncing Balls | Bouncing Ball Effekt | Anzahl der Bälle
-| 92 | Sinelon | Fastled sinusförmiges bewegliches Auge Fade-Rate
+| 91 | Hüpfende Balle | Hüpfender Ball Effekt | Anzahl der Bälle
+| 92 | Sinelon | Fastled sinusförmiges bewegliches | Fade-Rate
 | 93 | Sinelon Dual | Sinelon aus beiden Richtungen | Fade-Rate
 | 94 | Sinelon Regenbogen | Sinelon in Regenbogenfarben | Fade-Rate
 | 95 | Popcorn | knallende Kernel | Anzahl der Kernel
-| 96 | Tropfen | Wassertropfwirkung | Intensität des Tropfens
+| 96 | Tropfen | Wassertropf Effekt | Intensität des Tropfens
 | 97 | Plasma | Plasma Lampe | Maximale Helligkeit
-| 98 | Prozent | Leuchtet einen Prozentsatz des Segments auf Prozentsatz
-| 99 | Wellenregenbogen | Wie Welligkeit, aber mit einem schwach beleuchteten wechselnden Hintergrund Rate der neuen Wellen
-| 100 | Herzschlag | LED-Streifen pulsierender Rhythmus ähnlich einem Herzschlag - -
+| 98 | Prozent | Leuchtet einen Prozentsatz des Segments auf Prozentsatz | Prozentsatz
+| 99 | Wellen Regenbogen | Wie Welligkeit, aber mit einem schwach beleuchteten wechselnden Hintergrund | Rate der neuen Wellen
+| 100 | Herzschlag | Pulsierender Rhythmus ähnlich einem Herzschlag | -
 
 ### Paletten
 
