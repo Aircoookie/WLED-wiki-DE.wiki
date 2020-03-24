@@ -48,17 +48,16 @@
 | 43 | Regen | Wie Feuerwerk, aber die Blobs bewegen sich <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_43.gif) | Menge Regen
 | 44 | Frohe Weihnachten | Läufen 2, verwendet jedoch immer Rot und Grün <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_44.gif) | Anzahl der LEDs leuchtet/leuchtet nicht
 | 45 | Feuer flackern | LEDs flackern zufällig <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_45.gif) | Flacker Intensität
-| 46 | Farbverlauf | Verschiebt einen Sättigungsgradienten der Primärfarbe entlang des Streifens <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_46.gif) | Verlaufsbreite
-| 47 | Laden | Verschiebt ein Sägezahnmuster entlang des Streifens <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_47.gif) | Breite
-| 48 | Polizei | Ein roter und ein blauer Punkt laufen | Größe der Punkte
-| 49 | Polizei Alle | Zwei Bereiche, einer rot und einer blau - -
-| 50 | Zwei Punkte | Wie die Polizei, aber mit benutzerdefinierten Farben Größe der Punkte
-| 51 | Zwei Bereiche | Wie Police All, aber mit benutzerdefinierten Farben - -
-| 51 | Zwei Bereiche | Wie Police All, aber mit benutzerdefinierten Farben - -
-| 52 | Zirkus | Muster von sekundären, roten und weißen <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_52.gif) | Breite des Musters
-| 53 | Halloween | Läuft 2, verwendet aber immer Orange und Lila <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_53.gif) | Anzahl der LEDs leuchtet / leuchtet nicht
-| 54 | Tri Chase | Wie Chase, aber mit 3 Farben <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_54.gif) | Breite des Musters
-| 55 | Tri Wipe | Wie Wipe, schaltet jedoch LEDs als "dritte Farbe" aus <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_55.gif) | - -
+| 46 | Farbverlauf | Verschiebt einen Sättigungsgradienten der Primärfarbe entlang des Streifens <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_46.gif) | Verlaufsbreite
+| 47 | Laden | Verschiebt ein Sägezahnmuster entlang des Streifens <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_47.gif) | Breite
+| 48 | Polizei | Ein roter und ein blauer Punkt laufen | Size of dots
+| 49 | Polizei Alle | Zwei Bereiche, einer rot und einer blau, fegen | -
+| 50 | Zwei Punkte | Wie die Polizei, aber mit benutzerdefinierten Farben Größe der Punkte | Größe der Punkte
+| 51 | Zwei Bereiche | Wie Police Alle, aber mit benutzerdefinierten Farben | -
+| 52 | Zirkus | Muster von sekundären, roten und weißen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_52.gif) | Breite des Musters
+| 53 | Halloween | Läufen 2, verwendet aber immer Orange und Lila <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_53.gif) | Anzahl der LEDs leuchtet/leuchtet nicht
+| 54 | Tri Chase | Wie Chase, aber mit 3 Farben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_54.gif) | Breite des Musters
+| 55 | Tri Wipe | Wie Wipe, schaltet jedoch LEDs als "dritte Farbe" aus <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_55.gif) | -
 | 56 | Tri Fade | Überblendet den gesamten Streifen von Primärfarbe zu Sekundärfarbe zu Aus <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_56.gif) | - -
 | 57 | Blitz | Kurzer zufälliger weißer Blitz ähnlich einem Blitz <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_57.gif) | Anzahl der Blitze
 | 58 | Intensivstation | Zwei "Augen" laufen auf gegenüberliegenden Seiten des Streifens <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_58.gif) | - -
