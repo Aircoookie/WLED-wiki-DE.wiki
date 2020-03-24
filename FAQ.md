@@ -190,7 +190,7 @@ Wenn Sie ein Ticket erstellen, teilen Sie bitte:
 - wie Sie alle Komponenten verkabelt haben (ein Diagramm und / oder Bild hilft oft)
 - die BIN-Datei, die Sie flashen wollten (Version und Dateiname)
 - Mit welcher Software, Befehl und Konfiguration haben Sie versucht, Mode zu machen
-- ob Sie den Schnellstart- und Kompilierungseinstellungen unter https://github.com/Aircoookie/WLED/wiki gefolgt sind?
+- ob Sie den Schnellstart- und Kompilierungseinstellungen unter https://github.com/Aircoookie/WLED-wiki-DE/wiki gefolgt sind?
 - ob es jemals funktioniert hat
 - wenn es ohne angeschlossene LEDs funktioniert (zum Beispiel der Controller, der gerade über USB an Ihren PC angeschlossen wurde)
 - ob Sie DHCP oder statische IP verwenden / versuchen
