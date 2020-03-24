@@ -11,7 +11,7 @@
 [Makros](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Makros)
 [Voreinstellungen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Voreinstellungen)
 [Segmente](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Segmente)
-[Webserver-Sitemap](https://github.com/Aircoookie/WLED/wiki/Subpages)
+[Webserver-Sitemap] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Subpages)
 
 ### Schnittstellen
 [Blynk](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Blynk)
