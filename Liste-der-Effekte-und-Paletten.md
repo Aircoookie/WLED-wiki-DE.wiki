@@ -17,8 +17,8 @@
 | 12 | Fade | Überblendet reibungslos zwischen Primär- und Sekundärfarbe <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_12.gif) | -
 | 13 | Theater | Muster aus einer beleuchteten und zwei nicht beleuchteten LEDs <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_13.gif) | Lichteinfall
 | 14 | Theater Regenbogen | Wie Chase, verwendet jedoch die Farben des Regenbogens <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_14.gif) | -
-| 15 | Laufen | Sinuswellen scrollen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_15.gif) | Wavelength
-| 16 | Säge | Scrollen von Sägezahnwellen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_16.gif) | Wavelength
+| 15 | Laufen | Sinuswellen scrollen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_15.gif) | Wellenlänge
+| 16 | Säge | Scrollen von Sägezahnwellen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_16.gif) | Wellenlänge
 | 17 | Funkeln | Zufällige LEDs leuchten in der Primärfarbe mit Sekundärfarbe als Hintergrund, schaltet alles aus <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_17.gif) | Anzahl der LEDs, die aufleuchten
 | 18 | Auflösen | Füllt LEDs mit Primär in zufälliger Reihenfolge und dann wieder aus <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_18.gif) | Auflösungsrate
 | 19 | Auflösen Rnd | Füllt LEDs mit zufälligen Farben in zufälliger Reihenfolge und dann wieder aus <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_19.gif) | Auflösungsrate
@@ -28,7 +28,7 @@
 | 23 | Blitz | Alle LEDs leuchten in der Sekundärfarbe, alle LEDs blinken in einem einzigen kurzen Burst in der Primärfarbe <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_23.gif) | -
 | 24 | Blitz Regenbogen | Wie Blitz, wechselt durch den Regenbogen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_24.gif) | -
 | 25 | Mega Blitz | Alle LEDs leuchten in der Sekundärfarbe, alle LEDs blinken in mehreren kurzen Bursts in der Primärfarbe <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_25.gif) | -
-| 26 | Blink Regenbogen | Wie Blinken, wechselt durch den Regenbogen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_26.gif) | Blink Duty cycle
+| 26 | Blink Regenbogen | Wie Blinken, wechselt durch den Regenbogen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_26.gif) | Blink-Arbeitszyklus
 | 27 | Android | Abschnitt unterschiedlicher Länge läuft <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_27.gif) | Maximale Abschnittslänge
 | 28 | Chase | 2 LEDs in Primärfarbe laufen auf Sekundärfarben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_28.gif) | Größe des Verfolgers
 | 29 | Chase Zufällig | Wie Chase, hinterlässt jedoch Spuren zufälliger Farben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_29.gif) | Größe des Verfolgers
