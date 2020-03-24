@@ -66,14 +66,14 @@
 | 61 | Stream 2 | Flush zufällige Farbtöne entlang der Folge <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_61.gif) | -
 | 62 | Oszillieren | Bereiche mit Primär- und Sekundärfarben bewegen sich zwischen entgegengesetzten Enden und kombinieren Farben dort, wo sie sich berühren <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_62.gif) | -
 | 63 | Pride 2015 | Regenbogen mit Helligkeitsschwankungen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_63.gif) | -
-| 64 | Jonglieren | Acht farbige Punkte laufen und hinterlassen Spuren <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_64.gif) | Fade-Rate
-| 65 | Palette | Laufende Farbpalette <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_65.gif) | - -
-| 66 | Feuer 2012 | Simuliert flackerndes Feuer in Rot und Gelb <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_66.gif) | Funkelndes Feuer
-| 67 | Farbwellen | Wie Pride 2015, verwendet jedoch Paletten <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_67.gif) | - -
-| 68 | BPM | Impulse, die sich auf der Palette hin und her bewegen <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_68.gif) | BPM-Einstellung
-| 69 | Füllgeräusch | Rauschmuster <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_69.gif) | - -
-| 70 | Lärm 1 | Schnelles Rauschverschiebungsmuster <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_70.gif) | - -
-| 71 | Lärm 2 | Schnelles Rauschverschiebungsmuster <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_71.gif) | - -
+| 64 | Jonglieren | Acht farbige Punkte laufen und hinterlassen Spuren <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_64.gif) | Fade-Rate
+| 65 | Palette | Laufende Farbpalette <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_65.gif) | -
+| 66 | Feuer 2012 | Simuliert flackerndes Feuer in Rot und Gelb <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_66.gif) | Funkeln des Feuer
+| 67 | Farbwellen | Wie Pride 2015, verwendet jedoch Paletten <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_67.gif) | -
+| 68 | BPM | Impulse, die sich auf der Palette hin und her bewegen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_68.gif) | BPM-Einstellung
+| 69 | Fill Noise | Rauschmuster <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_69.gif) | -
+| 70 | Noise 1 | Schnelles Rauschverschiebungsmuster <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_70.gif) | -
+| 71 | Noise 2 | Schnelles Rauschverschiebungsmuster <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_71.gif) | -
 | 72 | Lärm 3 | Rauschverschiebungsmuster <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_72.gif) | - -
 | 73 | Lärm 4 | Rauschfunkenmuster <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_73.gif) | - -
 | 74 | Colortwinkle | LEDs leuchten zufällig in zufälligen Farben und erlöschen wieder <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_74.gif) | Funkelrate
