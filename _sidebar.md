@@ -30,8 +30,8 @@
 [Kompatible Software] (https://github.com/Aircoookie/WLED/wiki/Compatible-software)
 [Home Automation-Konfigurationen] (https://github.com/Aircoookie/WLED/wiki/Home-Automation-systems)
 [Hinzufügen benutzerdefinierter Funktionen] (https://github.com/Aircoookie/WLED/wiki/Add-own-functionality)
-[Fernzugriff und IFTTT] (https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)
-[Sicherheit](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Security)
+[Fernzugriff und IFTTT] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Fernzugriff-und-IFTTT)
+[Sicherheit](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Sicherheit)
 
 ### Links
 [Android App] (https://play.google.com/store/apps/details?id=com.aircoookie.WLED)
