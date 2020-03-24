@@ -34,20 +34,20 @@
 | 29 | Chase Zufällig | Wie Chase, hinterlässt jedoch Spuren zufälliger Farben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_29.gif) | Größe des Verfolgers
 | 30 | Chase Regenbogen | Wie 28, hinterlässt aber Spuren des Regenbogens <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_30.gif) | Größe des Verfolgers
 | 31 | Chase Blitz | 2 LEDs blinken in Sekundärfarbe, während der Rest in Primärfarbe leuchtet. Die blinkenden LEDs wandern von Anfang bis Ende  <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_31.gif) | -
-| 32 | Chase Blitz Rnd | ie Chase Flash, aber die 2 LEDs blinken in zufälligen Farben und hinterlassen eine zufällige Farbe <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_32.gif) | -
+| 32 | Chase Blitz Rnd | Wie Chase Flash, aber die 2 LEDs blinken in zufälligen Farben und hinterlassen eine zufällige Farbe <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_32.gif) | -
 | 33 | Regenbogen Läufer | Wie Chase, aber die 2 LEDs leuchten in Regenbogenfarben und hinterlassen eine Primärfarbspur <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_33.gif) | Größe des Verfolgers
 | 34 | Bunt | Verschieben des Rot-Bernstein-Grün-Blau-Musters <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_34.gif) | 0-127: Pastel colors 128-255: Saturated colors
 | 35 | Ampel | Emuliert eine Ampel <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_35.gif) | -
 | 36 | Sweep Zufällig | Wie Sweep, verwendet jedoch zufällige Farben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_36.gif) | Glättung
 | 37 | Laufen 2 | Das Muster von n primären und n sekundären LEDs bewegt sich entlang des Streifens <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_37.gif) | Anzahl der LEDs leuchtet/leuchtet nicht
-| 38 | Rot & Blau | Läuft 2, verwendet aber immer Rot und Blau <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_38.gif) | Anzahl der LEDs leuchtet / leuchtet nicht
-| 39 | Stream | Flush-Bänder mit zufälligen Farbtönen entlang der Zeichenfolge <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_39.gif) | Breite jedes Bandes (niedriger ist breiter)
-| 40 | Scanner | Der Punkt bewegt sich zwischen den Enden und hinterlässt eine verblassende Spur <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_40.gif) | Fade-Rate
-| 41 | Leuchtturm | Der Punkt bewegt sich von Anfang bis Ende und hinterlässt eine verblassende Spur <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_41.gif) | Fade-Rate
-| 42 | Feuerwerk | Zufällige Farbkleckse leuchten auf und verblassen dann wieder <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_42.gif) | Menge Feuerwerk
-| 43 | Regen | Wie Feuerwerk, aber die Blobs bewegen sich <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_43.gif) | Amout des Regens
-| 44 | Frohe Weihnachten | Läuft 2, verwendet jedoch immer Rot und Grün <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_44.gif) | Anzahl der LEDs leuchtet / leuchtet nicht
-| 45 | Feuer flackert | LEDs flackern zufällig <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_45.gif) | Flackernde Intensität
+| 38 | Rot & Blau | Läufen 2, verwendet aber immer Rot und Blau <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_38.gif) | Anzahl der LEDs leuchtet/leuchtet nicht
+| 39 | Stream | Flush-Bänder mit zufälligen Farbtönen entlang des Stripes <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_39.gif) | Breite jedes Bandes (niedriger ist breiter)
+| 40 | Scanner | Der Punkt bewegt sich zwischen den Enden und hinterlässt eine verblassende Spur <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_40.gif) | Fade-Rate
+| 41 | Leuchtturm | Der Punkt bewegt sich zwischen den Enden und hinterlässt eine verblassende Spur <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_41.gif) | Fade-Rate
+| 42 | Feuerwerk | Zufällige Farbkleckse leuchten auf und verblassen dann wieder <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_42.gif) | Menge Feuerwerk
+| 43 | Regen | Wie Feuerwerk, aber die Blobs bewegen sich <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_43.gif) | Menge Regen
+| 44 | Frohe Weihnachten | Läufen 2, verwendet jedoch immer Rot und Grün <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_44.gif) | Anzahl der LEDs leuchtet/leuchtet nicht
+| 45 | Feuer flackern | LEDs flackern zufällig <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_45.gif) | Flacker Intensität
 | 46 | Farbverlauf | Verschiebt einen Sättigungsgradienten der Primärfarbe entlang des Streifens <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_46.gif) | Verlaufsbreite
 | 47 | Laden | Verschiebt ein Sägezahnmuster entlang des Streifens <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_47.gif) | Breite
 | 48 | Polizei | Ein roter und ein blauer Punkt laufen | Größe der Punkte
