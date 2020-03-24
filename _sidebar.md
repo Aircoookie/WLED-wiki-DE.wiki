@@ -14,7 +14,7 @@
 [Webserver-Sitemap] (https://github.com/Aircoookie/WLED/wiki/Subpages)
 
 ### Schnittstellen
-[Blynk] (https://github.com/Aircoookie/WLED/wiki/Blynk)
+[Blynk] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Blynk)
 [DMX-Ausgabe] (https://github.com/Aircoookie/WLED/wiki/DMX-Output)
 [E1.31 (DMX)] (https://github.com/Aircoookie/WLED/wiki/E1.31-DMX)
 [UDP Realtime] (https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control)
