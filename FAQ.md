@@ -41,7 +41,7 @@ Ich empfehle Ihnen dringend, die WLED-App zu installieren, die die automatische 
 <Einzelheiten>
 <Zusammenfassung> Ist es sicher, eine Portweiterleitung zum öffentlichen Internet durchzuführen, um die Lichter von überall aus zu steuern? </ Zusammenfassung>
 
-Siehe Seite [this] (https://github.com/Aircoookie/WLED/wiki/Security).
+Siehe Seite [this] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Sicherheit).
 </ Einzelheiten>
    
 <Einzelheiten>
