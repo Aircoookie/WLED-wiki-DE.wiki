@@ -54,18 +54,18 @@
 | 49 | Polizei Alle | Zwei Bereiche, einer rot und einer blau, fegen | -
 | 50 | Zwei Punkte | Wie die Polizei, aber mit benutzerdefinierten Farben Größe der Punkte | Größe der Punkte
 | 51 | Zwei Bereiche | Wie Police Alle, aber mit benutzerdefinierten Farben | -
-| 52 | Zirkus | Muster von sekundären, roten und weißen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_52.gif) | Breite des Musters
+| 52 | Zirkus | Muster von sekundären, roten und weißen Pixeln <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_52.gif) | Breite des Musters
 | 53 | Halloween | Läufen 2, verwendet aber immer Orange und Lila <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_53.gif) | Anzahl der LEDs leuchtet/leuchtet nicht
 | 54 | Tri Chase | Wie Chase, aber mit 3 Farben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_54.gif) | Breite des Musters
 | 55 | Tri Wipe | Wie Wipe, schaltet jedoch LEDs als "dritte Farbe" aus <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_55.gif) | -
-| 56 | Tri Fade | Überblendet den gesamten Streifen von Primärfarbe zu Sekundärfarbe zu Aus <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_56.gif) | - -
-| 57 | Blitz | Kurzer zufälliger weißer Blitz ähnlich einem Blitz <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_57.gif) | Anzahl der Blitze
-| 58 | Intensivstation | Zwei "Augen" laufen auf gegenüberliegenden Seiten des Streifens <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_58.gif) | - -
-| 59 | Multi Comet | Wie Scanner, erstellt jedoch mehrere Trails <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_59.gif) | Fade-Rate
-| 60 | Dual Scanner | Wie Scanner, jedoch mit zwei Punkten auf gegenüberliegenden Seiten <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_60.gif) | Fade-Rate
-| 61 | Stream 2 | Flush zufällige Farbtöne entlang der Zeichenfolge <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_61.gif) | - -
-| 62 | Oszillieren | Bereiche mit Primär- und Sekundärfarben bewegen sich zwischen entgegengesetzten Enden und kombinieren Farben dort, wo sie <br /> berühren! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_62.gif) | - -
-| 63 | Stolz 2015 | Regenbogenradfahren mit Helligkeitsschwankungen <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_63.gif) | - -
+| 56 | Tri Fade | Überblendet den gesamten Streifen von Primärfarbe zu Sekundärfarbe zu Aus <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_56.gif) | -
+| 57 | Lightning | Kurzer zufälliger weißer Blitz ähnlich einem Blitz <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_57.gif) | Anzahl der Blitze
+| 58 | ICU | Zwei "Augen" laufen auf gegenüberliegenden Seiten des Streifens <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_58.gif) | -
+| 59 | Multi Comet | Wie Scanner, erstellt jedoch mehrere Trails <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_59.gif) | Fade rate
+| 60 | Dual Scanner | Wie Scanner, jedoch mit zwei Punkten auf gegenüberliegenden Seiten <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_60.gif) | Fade rate
+| 61 | Stream 2 | Flush zufällige Farbtöne entlang der Folge <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_61.gif) | -
+| 62 | Oszillieren | Bereiche mit Primär- und Sekundärfarben bewegen sich zwischen entgegengesetzten Enden und kombinieren Farben dort, wo sie sich berühren <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_62.gif) | -
+| 63 | Pride 2015 | Regenbogen mit Helligkeitsschwankungen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_63.gif) | -
 | 64 | Jonglieren | Acht farbige Punkte laufen und hinterlassen Spuren <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_64.gif) | Fade-Rate
 | 65 | Palette | Laufende Farbpalette <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_65.gif) | - -
 | 66 | Feuer 2012 | Simuliert flackerndes Feuer in Rot und Gelb <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_66.gif) | Funkelndes Feuer
