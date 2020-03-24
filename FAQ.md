@@ -99,8 +99,8 @@ Ihre Datenleitung kann nur [so lang] sein (https://youtu.be/ZFO_QOBG9Bs?t=657). 
 Wenn sie nicht flackern, sondern lustige Farben anzeigen, versuchen Sie, in den LED-Einstellungen zwischen den RGB / RGBW-Modi zu wechseln.
 </details>
    
-<Einzelheiten>
-<Zusammenfassung>Nicht alle meine LEDs leuchten auf.</Zusammenfassung>
+<details>
+<summary>Nicht alle meine LEDs leuchten auf.</summary>
 
 #### Grund 1
 Standardmäßig ist die LED-Anzahl auf 30 eingestellt.
@@ -112,27 +112,27 @@ WLED unterstützt derzeit bis zu 1500 einzelne LEDs (empfohlen werden maximal 75
 
 #### Grund 2
 Eine LED in Ihrer Kette ist möglicherweise defekt. Versuchen Sie es mit einem anderen Streifen oder entfernen Sie die erste LED, die nicht aufleuchtet. Stellen Sie sicher, dass Sie sich im Solid-Effekt-Modus befinden und die LED-Anzahl zuerst hoch genug eingestellt ist!
-</Einzelheiten>
+</details>
    
-<Einzelheiten>
-<Zusammenfassung>Wie schalte ich die hellblaue Onboard-LED aus?</Zusammenfassung>
+<details>
+<summary>Wie schalte ich die hellblaue Onboard-LED aus?</summary>
 
 Diese LED kann sehr ablenkend sein. Leider kann es nicht einfach deaktiviert werden, da es den gpio2 / D4-Pin mit dem LED-Ausgang teilt. Derzeit gibt es 3 Problemumgehungen:
 - Decken Sie die LED ab
 - Entfernen Sie die LED dauerhaft (Entlöten oder Druck ausüben, z. B. mit einem Schlitzschraubendreher).
 - Verwenden Sie eine andere LEDPIN, obwohl die Standardeinstellung für einen stabilen Betrieb empfohlen wird
-</Einzelheiten>
+</details>
 
 ## Allgemeine Fragen
 
-<Einzelheiten>
-<Zusammenfassung>Was bedeutet der Name WLED?</Zusammenfassung>
+<details>
+<summary>Was bedeutet der Name WLED?</summary>
 
 WiFi Lichteffekt-Treiber. Es hat auch LED im Namen und ähnelt dem offiziellen Begriff für WiFi, WLAN!
-</Einzelheiten>
+</details>
 
-<Einzelheiten>
-<Zusammenfassung>Welche LED-Streifenhardware wird von WLED unterstützt?</Zusammenfassung>
+<details>
+<summary>Welche LED-Streifenhardware wird von WLED unterstützt?</summary>
 
 Die kompatiblen Chipsätze für die Farbcodierung sind
 
@@ -158,24 +158,24 @@ Neben den ** digital adressierbaren ** LED-Streifen werden auch die guten alten 
 - 4 Pins: RGB
 - 5 Pins: RGBW / RGBWW / RGBCW / RGBNW (RGB + ein weißer Kanal)
 - 6 Pins: RGBCT (RGB + 2 weiße Kanäle)
-</Einzelheiten>
+</details>
 
 ## Meine Frage oder Lösung befindet sich nicht auf dieser Seite
 
-<Einzelheiten>
-<Zusammenfassung>Vielleicht schauen Sie sich das Forum an?</Zusammenfassung>
+<details>
+<summary>Vielleicht schauen Sie sich das Forum an?</summary>
 
 Sie können [das WLED Discord-Forum] (https://wled.discourse.group) auschecken und verwenden.
-</Einzelheiten>
+</details>
 
-<Einzelheiten>
-<Zusammenfassung>Durchsuchen Sie die Probleme</Zusammenfassung>
+<details>
+<summary>Durchsuchen Sie die Probleme</summary>
 
 Vielleicht hat bereits jemand Ihr Problem gemeldet, daher wäre jeder, der Support leistet, dankbar, wenn Sie sich etwas Zeit nehmen, um [die vorhandenen Probleme zu durchsuchen] (https://github.com/Aircoookie/WLED/issues).
-</Einzelheiten>
+</details>
 
-<Einzelheiten>
-<Zusammenfassung>Wenn ich ein neues Problem melde, was muss ich dann teilen?</Zusammenfassung>
+<details>
+<summary>Wenn ich ein neues Problem melde, was muss ich dann teilen?</summary>
 
 Wenn Sie ein Ticket erstellen, teilen Sie bitte:
 
@@ -192,4 +192,4 @@ Wenn Sie ein Ticket erstellen, teilen Sie bitte:
 - wenn es ohne angeschlossene LEDs funktioniert (zum Beispiel der Controller, der gerade über USB an Ihren PC angeschlossen wurde)
 - ob Sie DHCP oder statische IP verwenden / versuchen
 - ob Sie versucht haben, einen mobilen Hotspot anstelle Ihres WLAN-AP zu verwenden
-</Einzelheiten>
+</details>
