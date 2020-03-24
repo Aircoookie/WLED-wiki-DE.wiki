@@ -20,67 +20,67 @@ Sie können in der Routerkonfiguration oder auf der Einstellungsseite überprüf
 Eine einfachere Möglichkeit ist die Verwendung der WLED-Android-App mit automatischer Erkennung!
 </details>
    
-<Einzelheiten>
-<Zusammenfassung> Das Modul war einmal verbunden, aber ich kann es nicht mehr erreichen. </Zusammenfassung>
+<details>
+<summary>Das Modul war einmal verbunden, aber ich kann es nicht mehr erreichen.</summary>
 
 Stellen Sie zunächst sicher, dass Sie das verbundene WLAN selbst erreichen können (mit einem anderen Gerät).
 Überprüfen Sie, ob Sie eine Verbindung zum Access Point herstellen können, und fahren Sie mit ** 4.3.2.1 / reset ** fort.
 Andernfalls schalten Sie das Modul manuell aus und wieder ein.
-</Einzelheiten>
+</details>
 
-<Einzelheiten>
-<Zusammenfassung> Die Adresse wled-xxx.local (mDNS) funktioniert nicht. </Zusammenfassung>
+<details>
+<summary>Die Adresse wled-xxx.local (mDNS) funktioniert nicht.</summary>
 
 Dies funktioniert nur mit sofort einsatzbereiten Apple-Geräten. Sie können Bonjour installieren, damit es unter Windows funktioniert.
 Für Android gibt es keine bequeme Möglichkeit, dies zu erreichen, obwohl Sie Apps wie "Bonjour-Suche" verwenden können, um die IP zu finden.
 Ich empfehle Ihnen dringend, die WLED-App zu installieren, die die automatische Erkennung vereinfacht!
-</Einzelheiten>
+</details>
    
-<Einzelheiten>
-<Zusammenfassung> Ist es sicher, eine Portweiterleitung zum öffentlichen Internet durchzuführen, um die Lichter von überall aus zu steuern? </Zusammenfassung>
+<details>
+<summary>Ist es sicher, eine Portweiterleitung zum öffentlichen Internet durchzuführen, um die Lichter von überall aus zu steuern?</summary>
 
 Siehe Seite [this] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Sicherheit).
-</Einzelheiten>
+</details>
    
-<Einzelheiten>
-<Zusammenfassung> Mein Gerät reagiert nicht oder Animationen verzögern sich! </Zusammenfassung>
+<details>
+<summary>Mein Gerät reagiert nicht oder Animationen verzögern sich!</summary>
 
 Sie verwenden wahrscheinlich zu viele Synchronisierungsschnittstellen. Bitte aktivieren Sie jeweils nur eine der Farben Hue Sync, MQTT oder Blynk.
 Verwenden Sie für eine optimale Leistung zwei Geräte und synchronisieren Sie sie über den UDP-Notifier.
 Möglicherweise verwenden Sie auch sehr viele LEDs. 750 ist das empfohlene Maximum.
-</Einzelheiten>
+</details>
    
-<Einzelheiten>
-<Zusammenfassung> Ich habe einen Bootloop! (LEDs leuchten alle ~ 5 Sekunden auf) </Zusammenfassung>
+<details>
+<summary>Ich habe einen Bootloop! (LEDs leuchten alle ~ 5 Sekunden auf)</summary>
 
 Bitte öffnen Sie ein Problem oder senden Sie mir eine Nachricht auf Discord, um Ihr Problem zu beheben. In den meisten Fällen wird das Problem durch Löschen des Flashs (Arduino IDE-Kompilierungseinstellung: Flash löschen -> Alle Flash-Inhalte) behoben. Leider werden auch alle Ihre Einstellungen und Voreinstellungen zurückgesetzt. Sie können auch versuchen, das Problem durch Verwendung eines anderen ESP zu beheben. Wenn Sie mit lwip Version 2 kompiliert haben, versuchen Sie stattdessen Version 1.4 Höhere Bandbreite!
-</ Einzelheiten>
+</details>
 
 ## LED-Probleme
 
-<Einzelheiten>
-<Zusammenfassung> Meine LEDs leuchten überhaupt nicht. </Zusammenfassung>
+<details>
+<summary>Meine LEDs leuchten überhaupt nicht.</summary>
 
 Bitte stellen Sie sicher, dass Sie den Strip an GPIO2 angeschlossen haben und ausreichend mit Strom versorgt sind.
-</Einzelheiten>
+</details>
    
-<Einzelheiten>
-<Zusammenfassung> Meine LEDs werden nicht so hell wie sie sollten! </Zusammenfassung>
+<details>
+<summary>Meine LEDs werden nicht so hell wie sie sollten!</summary>
 
 Wenn der Helligkeitsregler in der Benutzeroberfläche bereits maximal ist, überprüfen Sie den automatischen Helligkeitsbegrenzer in den LED-Einstellungen.
 Stellen Sie die Milliampere-Grenze leicht unter die Nennleistung Ihres Netzteils ein.
 Wenn die LEDs gegen Ende des Streifens immer noch zu dunkel sind oder ihre Farbe ändern, kann es zu einem erheblichen Spannungsabfall kommen. Versuchen Sie, am Ende oder in der Mitte des Streifens 5 V mit einer geeigneten Verkabelung zu versorgen.
-</Einzelheiten>
+</details>
 
-<Einzelheiten>
-<Zusammenfassung> Wenn ich grün auswähle, werden die LEDs rot! </Zusammenfassung>
+<details>
+<summary>Wenn ich grün auswähle, werden die LEDs rot!</summary>
 
 Abhängig von der Art der verwendeten LEDs können Rot und Grün oder andere Farben umgekehrt werden. Sie können die Reihenfolge in den LED-Einstellungen ändern.
 WS2812B und die meisten verwandten Chips verwenden GRB, WS2811 verwendet in den meisten Fällen RGB.
-</Einzelheiten>
+</details>
    
-<Einzelheiten>
-<Zusammenfassung> Meine LEDs wirken lustig und flackern zufällig. </Zusammenfassung>
+<details>
+<summary>Meine LEDs wirken lustig und flackern zufällig.</summary>
 
 #### Grund 1
 Wenn Sie ein externes 5-V-Netzteil für Ihre LEDs verwenden, schließen Sie bitte die GND des Netzteils, der LEDs und des ESP an.
@@ -97,10 +97,10 @@ Ihre Datenleitung kann nur [so lang] sein (https://youtu.be/ZFO_QOBG9Bs?t=657). 
 
 #### Grund 4
 Wenn sie nicht flackern, sondern lustige Farben anzeigen, versuchen Sie, in den LED-Einstellungen zwischen den RGB / RGBW-Modi zu wechseln.
-</ Einzelheiten>
+</details>
    
 <Einzelheiten>
-<Zusammenfassung> Nicht alle meine LEDs leuchten auf. </Zusammenfassung>
+<Zusammenfassung>Nicht alle meine LEDs leuchten auf.</Zusammenfassung>
 
 #### Grund 1
 Standardmäßig ist die LED-Anzahl auf 30 eingestellt.
@@ -115,7 +115,7 @@ Eine LED in Ihrer Kette ist möglicherweise defekt. Versuchen Sie es mit einem a
 </Einzelheiten>
    
 <Einzelheiten>
-<Zusammenfassung> Wie schalte ich die hellblaue Onboard-LED aus? </Zusammenfassung>
+<Zusammenfassung>Wie schalte ich die hellblaue Onboard-LED aus?</Zusammenfassung>
 
 Diese LED kann sehr ablenkend sein. Leider kann es nicht einfach deaktiviert werden, da es den gpio2 / D4-Pin mit dem LED-Ausgang teilt. Derzeit gibt es 3 Problemumgehungen:
 - Decken Sie die LED ab
@@ -126,13 +126,13 @@ Diese LED kann sehr ablenkend sein. Leider kann es nicht einfach deaktiviert wer
 ## Allgemeine Fragen
 
 <Einzelheiten>
-<Zusammenfassung> Was bedeutet der Name WLED? </Zusammenfassung>
+<Zusammenfassung>Was bedeutet der Name WLED?</Zusammenfassung>
 
 WiFi Lichteffekt-Treiber. Es hat auch LED im Namen und ähnelt dem offiziellen Begriff für WiFi, WLAN!
 </Einzelheiten>
 
 <Einzelheiten>
-<Zusammenfassung> Welche LED-Streifenhardware wird von WLED unterstützt? </Zusammenfassung>
+<Zusammenfassung>Welche LED-Streifenhardware wird von WLED unterstützt?</Zusammenfassung>
 
 Die kompatiblen Chipsätze für die Farbcodierung sind
 
@@ -158,25 +158,24 @@ Neben den ** digital adressierbaren ** LED-Streifen werden auch die guten alten 
 - 4 Pins: RGB
 - 5 Pins: RGBW / RGBWW / RGBCW / RGBNW (RGB + ein weißer Kanal)
 - 6 Pins: RGBCT (RGB + 2 weiße Kanäle)
-</ Einzelheiten>
+</Einzelheiten>
 
 ## Meine Frage oder Lösung befindet sich nicht auf dieser Seite
 
 <Einzelheiten>
-<Zusammenfassung> Vielleicht schauen Sie sich das Forum an? </Zusammenfassung>
+<Zusammenfassung>Vielleicht schauen Sie sich das Forum an?</Zusammenfassung>
 
 Sie können [das WLED Discord-Forum] (https://wled.discourse.group) auschecken und verwenden.
-
 </Einzelheiten>
 
 <Einzelheiten>
-<Zusammenfassung> Durchsuchen Sie die Probleme </Zusammenfassung>
+<Zusammenfassung>Durchsuchen Sie die Probleme</Zusammenfassung>
 
 Vielleicht hat bereits jemand Ihr Problem gemeldet, daher wäre jeder, der Support leistet, dankbar, wenn Sie sich etwas Zeit nehmen, um [die vorhandenen Probleme zu durchsuchen] (https://github.com/Aircoookie/WLED/issues).
-</ Einzelheiten>
+</Einzelheiten>
 
 <Einzelheiten>
-<Zusammenfassung> Wenn ich ein neues Problem melde, was muss ich dann teilen? </Zusammenfassung>
+<Zusammenfassung>Wenn ich ein neues Problem melde, was muss ich dann teilen?</Zusammenfassung>
 
 Wenn Sie ein Ticket erstellen, teilen Sie bitte:
 
