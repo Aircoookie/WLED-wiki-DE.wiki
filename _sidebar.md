@@ -26,11 +26,11 @@
 [WLED UDP-Synchronisierung] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-UDP-Synchronisierung)
 
 ### Erweitert
-[Kompatible Hardware] (https://github.com/Aircoookie/WLED/wiki/Compatible-hardware)
-[Kompatible Software] (https://github.com/Aircoookie/WLED/wiki/Compatible-software)
-[Home Automation-Konfigurationen] (https://github.com/Aircoookie/WLED/wiki/Home-Automation-systems)
-[Hinzufügen benutzerdefinierter Funktionen] (https://github.com/Aircoookie/WLED/wiki/Add-own-functionality)
-[Fernzugriff und IFTTT] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Fernzugriff-und-IFTTT)
+[Kompatible Hardware](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Kompatible-Hardware)
+[Kompatible Software](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Kompatible-Software)
+[Home Automation-Konfigurationen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Hausautomationssysteme)
+[Hinzufügen benutzerdefinierter Funktionen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Eigene-Funktionen-hinzufügen)
+[Fernzugriff und IFTTT](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Fernzugriff-und-IFTTT)
 [Sicherheit](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Sicherheit)
 
 ### Links
