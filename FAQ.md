@@ -1,9 +1,9 @@
 ## Installation
 
-<Einzelheiten>
-<Zusammenfassung>Welche Binärdatei soll ich verwenden?</Zusammenfassung>
+<details>
+<summary>Welche Binärdatei soll ich verwenden?</summary>
 
-Bitte beachten Sie [diese Seite](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren).</Einzelheiten>
+Bitte beachten Sie [diese Seite](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren).</details>
 
 <Einzelheiten>
 <Zusammenfassung>Ich habe eine bin geflasht, aber ich bekomme überhaupt keine Antwort</Zusammenfassung>
