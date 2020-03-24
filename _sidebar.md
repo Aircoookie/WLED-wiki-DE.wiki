@@ -11,7 +11,7 @@
 [Makros](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Makros)
 [Voreinstellungen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Voreinstellungen)
 [Segmente](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Segmente)
-[Webserver-Sitemap] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Subpages)
+[Webserver-Sitemap] (https://github.com/Aircoookie/WLED/wiki/Subpages)
 
 ### Schnittstellen
 [Blynk](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Blynk)
@@ -31,7 +31,7 @@
 [Home Automation-Konfigurationen] (https://github.com/Aircoookie/WLED/wiki/Home-Automation-systems)
 [Hinzufügen benutzerdefinierter Funktionen] (https://github.com/Aircoookie/WLED/wiki/Add-own-functionality)
 [Fernzugriff und IFTTT] (https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT)
-[Sicherheit] (https://github.com/Aircoookie/WLED/wiki/Security)
+[Sicherheit](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Security)
 
 ### Links
 [Android App] (https://play.google.com/store/apps/details?id=com.aircoookie.WLED)
