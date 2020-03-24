@@ -5,7 +5,7 @@ Wenn Sie WLED von überall (dem öffentlichen Internet) aus steuern müssen, kö
 
 ### 1. Verwenden Sie Blynk
 
-Ab Version 0.7.1 unterstützt WLED die kostenlose IoT-Cloud Blynk! Siehe [Dies] (https://github.com/Aircoookie/WLED/wiki/Blynk/) für Details! Es hat eine schöne App, mit der Sie die Lichter von überall aus steuern können!
+Ab Version 0.7.1 unterstützt WLED die kostenlose IoT-Cloud Blynk! Siehe [Dies] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Blynk/) für Details! Es hat eine schöne App, mit der Sie die Lichter von überall aus steuern können!
 
 ### 2. Verwenden Sie ein Amazon Echo-Gerät
 Wenn Sie Ihr Alexa-Gerät für die Steuerung von WLED eingerichtet haben, können Sie einfach die Alexa-App oder ein anderes mit Ihrem Konto verknüpftes Echo-Gerät verwenden, um Ihre Lichter zu steuern (nur Ein / Aus und Helligkeit).
