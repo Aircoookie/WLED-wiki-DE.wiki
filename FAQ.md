@@ -3,7 +3,7 @@
 <Einzelheiten>
 <Zusammenfassung> Welche Binärdatei soll ich verwenden? </ Zusammenfassung>
 
-Bitte beachten Sie [diese Seite] (https://github.com/Aircoookie/WLED/wiki/Install-WLED-binary).
+Bitte beachten Sie [diese Seite] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren).
 </ Einzelheiten>
 
 <Einzelheiten>
