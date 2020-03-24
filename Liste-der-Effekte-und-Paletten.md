@@ -9,7 +9,7 @@
 | 4 | Wipe Zufällig | Wie Wischen, verwendet jedoch zufällige Farben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_4.gif) | Glättung
 | 5 | Zufällige Farben | Wendet eine neue zufällige Farbe auf alle LEDs an <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_5.gif) | Dauer des Verblassens zwischen den Farben
 | 6 | Sweep | Schaltet zwischen primären und sekundären LEDs um und wechselt die LEDs nacheinander. Beginnen Sie mit dem Starten. <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_6.gif) | Glättung
-| 7 | Dynamisch | Setzt jede LED auf eine zufällige Farbe <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_7.gif) | 0-127: Einzelne LED einstellen 128-255: Alle LEDs einstellen
+| 7 | Dynamisch | Setzt jede LED auf eine zufällige Farbe <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_7.gif) | 0-127: Einzelne LED einstellen 128-255: Alle LEDs einstellen
 | 8 | Colorloop | Wechseln alle LEDs durch die Regenbogenfarben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_8.gif) | 0-127: Pastellfarben 128-255: Gesättigte Farben
 | 9 | Regenbogen | Zeigt Regenbogenfarben entlang des gesamten Streifens an <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_9.gif) | Anzahl der Regenbogen
 | 10 | Scan | Ein einzelnes primärfarbenes Licht wandert zwischen Anfang und Ende <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_10.gif) | Punktgröße scannen
