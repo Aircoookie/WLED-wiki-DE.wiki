@@ -5,7 +5,7 @@
 | 0 | Voll | Volle Primärfarbe auf allen LEDs <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_0.gif) | -
 | 1 | Blink | Blinkt zwischen Primär- und Sekundärfarbe <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_1.gif) | Arbeitszyklus des Blinkens
 | 2 | Atme | Primärfarbe wechselt zwischen dunkel und hell <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_2.gif) | - -
-| 3 | Wischen | Schaltet zwischen primären und sekundären LEDs um, wechselt nacheinander von Anfang bis Ende <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_3.gif) | Glätte
+| 3 | Wischen | Schaltet zwischen primären und sekundären LEDs um, wechselt nacheinander von Anfang bis Ende <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_3.gif) | Glätte
 | 4 | Zufällig abwischen | Wie Wipe, verwendet jedoch zufällige Farben <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_4.gif) | Glätte
 | 5 | Zufällige Farben | Wendet eine neue zufällige Farbe auf alle LEDs an <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_5.gif) | Dauer des Verblassens zwischen den Farben
 | 6 | Sweep | Schaltet zwischen primären und sekundären LEDs um und wechselt die LEDs nacheinander. Beginnen Sie mit dem Starten. <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_6.gif ) | Glätte
