@@ -10,13 +10,13 @@
 [Liste der Effekte und Paletten](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Liste-der-Effekte-und-Paletten)
 [Makros](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Makros)
 [Voreinstellungen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Voreinstellungen)
-[Segmente] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Segmente)
-[Webserver-Sitemap] (https://github.com/Aircoookie/WLED/wiki/Subpages)
+[Segmente](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Segmente)
+[Webserver-Sitemap](https://github.com/Aircoookie/WLED/wiki/Subpages)
 
 ### Schnittstellen
-[Blynk] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Blynk)
-[DMX-Ausgabe] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/DMX-Ausgabe)
-[E1.31 (DMX)] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/E1.31-DMX)
+[Blynk](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Blynk)
+[DMX-Ausgabe](https://github.com/Aircoookie/WLED-wiki-DE/wiki/DMX-Ausgabe)
+[E1.31 (DMX)](https://github.com/Aircoookie/WLED-wiki-DE/wiki/E1.31-DMX)
 [UDP Realtime] (https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control)
 [HTTP Request API] (https://github.com/Aircoookie/WLED/wiki/HTTP-request-API)
 [Infrarot] (https://github.com/Aircoookie/WLED/wiki/Infrared-Control)
