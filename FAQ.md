@@ -1,13 +1,13 @@
 ## Installation
 
 <Einzelheiten>
-<Zusammenfassung> Welche Binärdatei soll ich verwenden? </Zusammenfassung>
+<Zusammenfassung>Welche Binärdatei soll ich verwenden?</Zusammenfassung>
 
 Bitte beachten Sie [diese Seite](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren).
 </Einzelheiten>
 
 <Einzelheiten>
-<Zusammenfassung> Ich habe eine bin geflasht, aber ich bekomme überhaupt keine Antwort </ Zusammenfassung>
+<Zusammenfassung>Ich habe eine bin geflasht, aber ich bekomme überhaupt keine Antwort</Zusammenfassung>
 
 Einige Benutzer berichten, dass das erste Löschen des Flash (ja, sogar auf einem neuen Gerät) manchmal hilfreich ist.
 </Einzelheiten>
@@ -15,7 +15,7 @@ Einige Benutzer berichten, dass das erste Löschen des Flash (ja, sogar auf eine
 ## Verbindungsprobleme
 
 <Einzelheiten>
-<Zusammenfassung> Ich habe meine WiFi-Anmeldeinformationen eingegeben und neu gestartet, kann aber jetzt keine Verbindung zum Modul herstellen! </Zusammenfassung>
+<Zusammenfassung>Ich habe meine WiFi-Anmeldeinformationen eingegeben und neu gestartet, kann aber jetzt keine Verbindung zum Modul herstellen!</Zusammenfassung>
 
 Wenn Sie keine statische IP eingegeben haben, erhält das Modul automatisch eine dynamische IP vom Router.
 Sie können in der Routerkonfiguration oder auf der Einstellungsseite überprüfen, ob der Access Point noch aktiviert ist.
