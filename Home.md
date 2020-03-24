@@ -19,12 +19,12 @@ Für aktuelle Kompilierungen empfehle ich die neueste Arduino Core Version 2.6.2
 - Sie müssen die NeoPixelBus-Bibliothek von Makuna (2.5.7), FastLED, ESPAsyncWebServer, ESPAsyncTCP (AsyncTCP für ESP32), ESPAsyncUDP (nicht für ESP32) und IRRemoteESP8266 (nicht für ESP32) installieren. Alle anderen Abhängigkeiten sind der Einfachheit halber in WLED enthalten. Kompilieren und flashen Sie jetzt die Software!
 </ Details>
 
-** 3. ** Verwenden Sie ein WiFi-Gerät, um mit dem Standardkennwort "wled1234" eine Verbindung zum Zugangspunkt "WLED-AP" herzustellen.
+** 3.** Verwenden Sie ein WiFi-Gerät, um mit dem Standardkennwort "wled1234" eine Verbindung zum Zugangspunkt "WLED-AP" herzustellen.
 Gehen Sie in Ihrem Browser zur IP `4.3.2.1`. Sie sollten auch in der Lage sein, den eingebetteten DNS-Server zu verwenden und im Zugriffspunktmodus eine Verbindung zu "wled.me" herzustellen.
 
-** 4. ** Klicken Sie auf das Zahnradsymbol, um Einstellungen wie das Verbinden des Moduls mit Ihrem Heim-WLAN zu bearbeiten.
+**4.** Klicken Sie auf das Zahnradsymbol, um Einstellungen wie das Verbinden des Moduls mit Ihrem Heim-WLAN zu bearbeiten.
 
-** 5. ** Überprüfen Sie in Ihrer Router-Geräteliste die IP-Adresse des WLED-Geräts in Ihrem lokalen Netzwerk. Verwenden Sie zur einfacheren Erkennung die WLED-App! Viel Spaß mit der Software!
+**5.** Überprüfen Sie in Ihrer Router-Geräteliste die IP-Adresse des WLED-Geräts in Ihrem lokalen Netzwerk. Verwenden Sie zur einfacheren Erkennung die WLED-App! Viel Spaß mit der Software!
 
 ### Einstellungen kompilieren:
 ESP8266:
