@@ -13,7 +13,7 @@ WLED wird bis zu sechs Themen abonnieren, um den Zustand der Lichter zu ändern.
 - ** [mqttDeviceTopic] / col ** \
   -> Farbe als HEX (#WWRRGGBB oder #RRGGBB) oder 32bit DEC senden. Hex hat '#', 'h' oder 'H' als Präfix.
 - ** [mqttDeviceTopic] / api ** \
-  -> Senden Sie einen API-Aufruf (unter Verwendung der Syntax [HTTP API] (https://github.com/Aircoookie/WLED/wiki/HTTP-request-API)). Sie können den "Gewinn" weglassen und einfach z. FX = 73
+  -> Senden Sie einen API-Aufruf (unter Verwendung der Syntax [HTTP API] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/HTTP-Anfrage-API)). Sie können den "Gewinn" weglassen und einfach z. FX = 73
 
 - ** [mqttGroupTopic] **
 - ** [mqttGroupTopic] / col **
