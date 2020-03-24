@@ -8,8 +8,7 @@ Bitte beachten Sie [diese Seite](https://github.com/Aircoookie/WLED-wiki-DE/wiki
 <Einzelheiten>
 <Zusammenfassung>Ich habe eine bin geflasht, aber ich bekomme überhaupt keine Antwort</Zusammenfassung>
 
-Einige Benutzer berichten, dass das erste Löschen des Flash (ja, sogar auf einem neuen Gerät) manchmal hilfreich ist.
-</Einzelheiten>
+Einige Benutzer berichten, dass das erste Löschen des Flash (ja, sogar auf einem neuen Gerät) manchmal hilfreich ist.</Einzelheiten>
 
 ## Verbindungsprobleme
 
