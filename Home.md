@@ -8,7 +8,7 @@ Wenn nicht anders angegeben, gelten alle Informationen für die neueste Version 
 
 2. Flashen Sie die Software auf Ihr ESP-Modul! Für diesen Schritt gibt es zwei Möglichkeiten:
 
-Ich möchte nur WLED verwenden! (Release-Binärdatei installieren)](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren)
+[Ich möchte nur WLED verwenden! (Release-Binärdatei installieren)](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren)
 
 <details>
 <Zusammenfassung> Ich möchte WLED ändern (Arduino IDE einrichten und aus dem Quellcode kompilieren) </ Zusammenfassung>
