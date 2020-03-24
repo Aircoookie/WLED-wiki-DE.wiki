@@ -32,7 +32,7 @@
 | 27 | Android | Abschnitt unterschiedlicher Länge läuft <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_27.gif) | Maximale Abschnittslänge
 | 28 | Chase | 2 LEDs in Primärfarbe laufen auf Sekundärfarben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_28.gif) | Größe des Verfolgers
 | 29 | Chase Zufällig | Wie Chase, hinterlässt jedoch Spuren zufälliger Farben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_29.gif) | Größe des Verfolgers
-| 30 | Chase Regenbogen | Wie 28, hinterlässt aber Spuren des Regenbogens <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_30.gif) | Größe des Verfolgers
+| 30 | Chase Regenbogen | Wie 28, hinterlässt aber Spuren des Regenbogens <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_30.gif) | Größe des Verfolgers
 | 31 | Chase Blitz | 2 LEDs blinken in Sekundärfarbe, während der Rest in Primärfarbe leuchtet. Die blinkenden LEDs wandern von Anfang bis Ende  <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_31.gif) | -
 | 32 | Chase Blitz Rnd | ie Chase Flash, aber die 2 LEDs blinken in zufälligen Farben und hinterlassen eine zufällige Farbe <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_32.gif) | -
 | 33 | Regenbogen Läufer | Wie Chase, aber die 2 LEDs leuchten in Regenbogenfarben und hinterlassen eine Primärfarbspur <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_33.gif) | Größe des Verfolgers
