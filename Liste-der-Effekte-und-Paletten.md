@@ -1,8 +1,8 @@
 ### Auswirkungen
 
 | EffectID | Name | Beschreibung | Intensitätsregler-Effekt
-| ---: | --- | --- | --- ---
-| 0 | Fest | Feste Primärfarbe auf allen LEDs <br />![](Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_0.gif) | -
+| ---: | --- | --- | ---
+| 0 | Voll | Volle Primärfarbe auf allen LEDs <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_0.gif) | -
 | 1 | Blink | Blinkt zwischen Primär- und Sekundärfarbe <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_1.gif) | Arbeitszyklus des Blinkens
 | 2 | Atme | Primärfarbe wechselt zwischen dunkel und hell <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_2.gif) | - -
 | 3 | Wischen | Schaltet zwischen primären und sekundären LEDs um, wechselt nacheinander von Anfang bis Ende <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_3.gif) | Glätte
