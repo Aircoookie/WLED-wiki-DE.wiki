@@ -3,8 +3,7 @@
 <Einzelheiten>
 <Zusammenfassung>Welche Binärdatei soll ich verwenden?</Zusammenfassung>
 
-Bitte beachten Sie [diese Seite](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren).
-</Einzelheiten>
+Bitte beachten Sie [diese Seite](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren).</Einzelheiten>
 
 <Einzelheiten>
 <Zusammenfassung>Ich habe eine bin geflasht, aber ich bekomme überhaupt keine Antwort</Zusammenfassung>
