@@ -4,7 +4,7 @@ Wenn nicht anders angegeben, gelten alle Informationen für die neueste Version 
 
 ### Schnellstartanleitung:
 
-1. Schließen Sie einen WS2812B-kompatiblen RGB (W) -LED-Strip an `GPIO2` (NodeMCU / Wemos-Pin` D4`) an. Optional können Sie einen normalerweise geöffneten Druckknopf an `GPIO0` (NodeMCU / Wemos Pin` D3`) und Masse anschließen.
+**1.** Schließen Sie einen WS2812B-kompatiblen RGB (W) -LED-Strip an `GPIO2` (NodeMCU / Wemos-Pin` D4`) an. Optional können Sie einen normalerweise geöffneten Druckknopf an `GPIO0` (NodeMCU / Wemos Pin` D3`) und Masse anschließen.
 
 2. Flashen Sie die Software auf Ihr ESP-Modul! Für diesen Schritt gibt es zwei Möglichkeiten:
 
