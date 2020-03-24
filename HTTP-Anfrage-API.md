@@ -7,7 +7,7 @@ Parameter können hinzugefügt werden, um einige der Variablen zu steuern.
 - Beispiel (AP): `192.168.4.1 / win & A = 255` setzt die Helligkeit auf Maximum
 - Beispiel (mdns): `led.local / win & A = 128 & FX = 0` setzt die Helligkeit auf die Hälfte und den Effekt auf Solid
 
-In Verbindung mit einer [Router-Port-Weiterleitung] (https://github.com/Aircoookie/WLED/wiki/Remote-Access-and-IFTTT) kann dies zur Automatisierung von WLED verwendet werden, beispielsweise über IFTTT.
+In Verbindung mit einer [Router-Port-Weiterleitung] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Fernzugriff-und-IFTTT) kann dies zur Automatisierung von WLED verwendet werden, beispielsweise über IFTTT.
 
 Fügen Sie nach der Basis-URL / IP einen oder mehrere der folgenden Parameter hinzu, um die Werte zu ändern:
 (Wenn der Parameter unbekannt oder der Wert unzulässig ist, passiert nichts)
