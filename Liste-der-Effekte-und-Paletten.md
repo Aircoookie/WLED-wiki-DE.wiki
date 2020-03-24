@@ -50,7 +50,7 @@
 | 45 | Feuer flackern | LEDs flackern zufällig <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_45.gif) | Flacker Intensität
 | 46 | Farbverlauf | Verschiebt einen Sättigungsgradienten der Primärfarbe entlang des Streifens <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_46.gif) | Verlaufsbreite
 | 47 | Laden | Verschiebt ein Sägezahnmuster entlang des Streifens <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_47.gif) | Breite
-| 48 | Polizei | Ein roter und ein blauer Punkt laufen | Size of dots
+| 48 | Polizei | Ein roter und ein blauer Punkt laufen | Größe der Punkte
 | 49 | Polizei Alle | Zwei Bereiche, einer rot und einer blau, fegen | -
 | 50 | Zwei Punkte | Wie die Polizei, aber mit benutzerdefinierten Farben Größe der Punkte | Größe der Punkte
 | 51 | Zwei Bereiche | Wie Police Alle, aber mit benutzerdefinierten Farben | -
