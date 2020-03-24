@@ -7,11 +7,11 @@
 [Einstellungen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Einstellungen)  
 
 ### Eigenschaften
-[Liste der Effekte und Paletten](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Liste-der-Effekte-und-Paletten)
-[Makros](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Makros)
-[Voreinstellungen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Voreinstellungen)
-[Segmente](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Segmente)
-[Webserver-Sitemap](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Unterseiten)
+[Liste der Effekte und Paletten](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Liste-der-Effekte-und-Paletten)  
+[Makros](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Makros)  
+[Voreinstellungen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Voreinstellungen)  
+[Segmente](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Segmente)  
+[Webserver-Sitemap](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Unterseiten)  
 
 ### Schnittstellen
 [Blynk](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Blynk)
