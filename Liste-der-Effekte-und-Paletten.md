@@ -106,19 +106,19 @@
 
 ### Paletten
 
-| PaletteID | Name | Beschreibung
-| ---: | --- | --- ---.
-| 0 | Standard | Die Palette wird je nach Effekt automatisch ausgewählt. Für die meisten Effekte ist dies die Primärfarbe <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_0.gif)
-| 1 | Zufallszyklus | Die Palette wechselt alle paar Sekunden zu einer zufälligen. Änderungen vorbehalten <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_1.gif)
-| 2 | Primärfarbe | Eine Palette, die nur aus der Primärfarbe <br /> besteht! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_2.gif)
-| 3 | Basierend auf primären | Besteht aus der Primärfarbe sowie einer leicht entsättigten Version und Schwarz <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_3.gif)
-| 4 | Farben einstellen | Eine Palette, die eine Mischung aller Segmentfarben ist <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_4.gif)
-| 5 | Basierend auf set | Enthält Primär-, Sekundärfarben und eine entsättigte Version <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_5.gif)
-| 6 | Party | Regenbogen ohne grüne Farbtöne <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_6.gif)
-| 7 | Wolke | Grau-bläuliche Farben <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_7.gif)
-| 8 | Lava | Dunkelrot, Gelb und Hellweiß <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_8.gif)
-| 9 | Ozean | Blaue, blaugrüne und weiße Farben <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_9.gif)
-| 10 | Wald | Gelbe und grüne Farbtöne <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_10.gif)
+| PalettenID | Name | Beschreibung
+| ---: | --- | ---
+| 0 | Standard | Die Palette wird je nach Effekt automatisch ausgewählt. Für die meisten Effekte ist dies die Primärfarbe<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_0.gif)
+| 1 | Zufallszyklus | Die Palette wechselt alle paar Sekunden zu einer zufälligen. Änderungen vorbehalten<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_1.gif)
+| 2 | Primärfarbe | Eine Palette, die nur aus der Primärfarbe besteht<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_2.gif)
+| 3 | Basierend auf primären | Besteht aus der Primärfarbe sowie einer leicht entsättigten Version und Schwarz<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_3.gif)
+| 4 | Farben einstellen | Eine Palette, die eine Mischung aller Segmentfarben ist<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_4.gif)
+| 5 | Basierend auf Set | Enthält Primär-, Sekundärfarben und eine entsättigte Version<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_5.gif)
+| 6 | Party | Regenbogen ohne grüne Farbtöne<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_6.gif)
+| 7 | Wolke | Grau-bläuliche Farben<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_7.gif)
+| 8 | Lava | Dunkelrot, Gelb und Hellweiß<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_8.gif)
+| 9 | Wolke | Blaue, blaugrüne und weiße Farben<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_9.gif)
+| 10 | Wald | Gelbe und grüne Farbtöne<br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_10.gif)
 | 11 | Regenbogen | Jeder Farbton <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_11.gif)
 | 11 | Regenbogen | Jeder Farbton <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_11.gif)
 | 12 | Regenbogenbänder | Regenbogenfarben mit schwarzen Flecken dazwischen <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/PAL_12.gif)
