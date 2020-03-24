@@ -23,7 +23,7 @@
 [JSON-API](https://github.com/Aircoookie/WLED-wiki-DE/wiki/JSON-API)  
 [MQTT](https://github.com/Aircoookie/WLED-wiki-DE/wiki/MQTT)  
 [Philips Hue Sync](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Philips-Hue-Sync)  
-[WLED UDP-Synchronisierung] (https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices-(UDP-Notifier))  
+[WLED UDP-Synchronisierung] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Sync-WLED-devices- (UDP-Notifier))  
 
 ### Erweitert
 [Kompatible Hardware](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Kompatible-Hardware)  
