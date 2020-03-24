@@ -5,20 +5,20 @@
 
 Bitte beachten Sie [diese Seite](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren).</details>
 
-<Einzelheiten>
-<Zusammenfassung>Ich habe eine bin geflasht, aber ich bekomme überhaupt keine Antwort</Zusammenfassung>
+<details>
+<summary>Ich habe eine bin geflasht, aber ich bekomme überhaupt keine Antwort</summary>
 
-Einige Benutzer berichten, dass das erste Löschen des Flash (ja, sogar auf einem neuen Gerät) manchmal hilfreich ist.</Einzelheiten>
+Einige Benutzer berichten, dass das erste Löschen des Flash (ja, sogar auf einem neuen Gerät) manchmal hilfreich ist.</details>
 
 ## Verbindungsprobleme
 
-<Einzelheiten>
-<Zusammenfassung>Ich habe meine WiFi-Anmeldeinformationen eingegeben und neu gestartet, kann aber jetzt keine Verbindung zum Modul herstellen!</Zusammenfassung>
+<details>
+<summary>Ich habe meine WiFi-Anmeldeinformationen eingegeben und neu gestartet, kann aber jetzt keine Verbindung zum Modul herstellen!</summary>
 
 Wenn Sie keine statische IP eingegeben haben, erhält das Modul automatisch eine dynamische IP vom Router.
 Sie können in der Routerkonfiguration oder auf der Einstellungsseite überprüfen, ob der Access Point noch aktiviert ist.
 Eine einfachere Möglichkeit ist die Verwendung der WLED-Android-App mit automatischer Erkennung!
-</Einzelheiten>
+</details>
    
 <Einzelheiten>
 <Zusammenfassung> Das Modul war einmal verbunden, aber ich kann es nicht mehr erreichen. </Zusammenfassung>
