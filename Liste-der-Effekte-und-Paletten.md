@@ -61,8 +61,8 @@
 | 56 | Tri Fade | Überblendet den gesamten Streifen von Primärfarbe zu Sekundärfarbe zu Aus <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_56.gif) | -
 | 57 | Lightning | Kurzer zufälliger weißer Blitz ähnlich einem Blitz <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_57.gif) | Anzahl der Blitze
 | 58 | ICU | Zwei "Augen" laufen auf gegenüberliegenden Seiten des Streifens <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_58.gif) | -
-| 59 | Multi Comet | Wie Scanner, erstellt jedoch mehrere Trails <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_59.gif) | Fade rate
-| 60 | Dual Scanner | Wie Scanner, jedoch mit zwei Punkten auf gegenüberliegenden Seiten <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_60.gif) | Fade rate
+| 59 | Multi Comet | Wie Scanner, erstellt jedoch mehrere Trails <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_59.gif) | Fade-Rate
+| 60 | Dual Scanner | Wie Scanner, jedoch mit zwei Punkten auf gegenüberliegenden Seiten <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_60.gif) | Fade-Rate
 | 61 | Stream 2 | Flush zufällige Farbtöne entlang der Folge <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_61.gif) | -
 | 62 | Oszillieren | Bereiche mit Primär- und Sekundärfarben bewegen sich zwischen entgegengesetzten Enden und kombinieren Farben dort, wo sie sich berühren <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_62.gif) | -
 | 63 | Pride 2015 | Regenbogen mit Helligkeitsschwankungen <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_63.gif) | -
@@ -82,14 +82,14 @@
 | 77 | Glatter Meteor | Reibungslos animierter Meteor <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_77.gif) | Fade-Rate
 | 78 | Eisenbahn | Zeigt Primär- und Sekundärfarbe auf abwechselnden LEDs an. Alle LEDs verblassen in ihrer entgegengesetzten Farbe und wieder zurück <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_78.gif) | Arbeitszyklus des Überblendungsübergangs
 | 79 | Welligkeit | Effekt, der zufälligen Wasserwellen ähnelt <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_79.gif) | Rate der neuen Wellen
-| 80 | Twinklefox | FastLED sanftes Funkeln mit langsamem Ein- / Ausblenden <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_80.gif) | Dichte
-| 81 | Twinklecat | Funkeln mit schnellem Ein- / Ausschalten <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_81.gif) | Dichte
-| 82 | Halloween Augen | Ein Paar blinkender Augen in zufälligen Abständen entlang des Streifens <br />! [] (Https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_82.gif) | Verblassender Rade der Augen
+| 80 | Twinklefox | FastLED sanftes Funkeln mit langsamem Ein/Ausblenden <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_80.gif) | Dichte
+| 81 | Twinklecat | TFunkeln mit schnellem Ein/Ausschalten <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_81.gif) | Dichte
+| 82 | Halloween Augen | Ein Paar blinkender Augen in zufälligen Abständen entlang des Streifens <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_82.gif) | Verblassend-Rate der Augen
 | 83 | Festes Muster | Geschwindigkeit schaltet die Anzahl der LEDs ein, Intensität aus | Anzahl der LEDs ausgeschaltet
-| 84 | Festes Muster Tri | Festes Muster mit drei Farben Anzahl der LEDs jeder Farbe
-| 85 | Spots | Feste Lichter mit gleichmäßiger Entfernung Größe jedes Spots
-| 86 | Flecken verblassen | Flecken, immer größer und kleiner | Verblassen jedes Punktes
-| 87 | Glitzer | Regenbogen mit weißen Glitzern Menge an Glitzer
+| 84 | Festes Muster Tri | Festes Muster mit drei Farben Anzahl der LEDs jeder Farbe | Anzahl der LEDs jeder Farbe
+| 85 | Spots | Feste Lichter mit gleichmäßiger Entfernung Größe jedes Spots | Größe jedes Punktes
+| 86 | Spots verblassen | Spots, immer größer und kleiner | Verblassen jedes Punktes
+| 87 | Glitzer | Regenbogen mit weißen Glitzern | Verblassen jedes Punktes
 | 88 | Kerze | Flackern ähnlich einer Kerzenflamme | Intensität des Flackerns
 | 89 | Feuerwerk Starburst | Explodierendes mehrfarbiges Feuerwerk | Fragmentanzahl
 | 90 | Feuerwerk 1D | eindimensionales Feuerwerk mit Fackel | Feuerseite
