@@ -63,7 +63,7 @@ callMode | Beschreibung | Verhalten
 8 | Voreingestellter Zyklus aktiv | notifyDirect?
 9 | Aktualisiert über Blynk | notifyDirect?
 
-*** Dies ist die Version des UDP-Protokolls.
+* Dies ist die Version des UDP-Protokolls.
 
 UDP-Version | Beschreibung | WLED-Version
 | --- | --- | --- |
