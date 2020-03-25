@@ -1,7 +1,7 @@
 Es ist möglich, WLED mit Hausautomationssystemen und anderer Software von Drittanbietern zu verbinden.
 Sie können jede von WLED bereitgestellte API verwenden (JSON, HTTP, UDP, MQTT). JSON wird bevorzugt. Diese Seite ist für Beispielcode gedacht und konfiguriert andere zur Steuerung von WLED über verschiedene Software von Drittanbietern:
 
-[HomeAssistant- und NodeRED-Flows] (https://github.com/Snipercaine/WLED-HomeAssistant)
+[HomeAssistant- und NodeRED-Flows](https://github.com/Snipercaine/WLED-HomeAssistant)
 
 ## Domoticz:
 Bitte sehen Sie https://github.com/frustreermeneer/domoticz-wled-plugin!
