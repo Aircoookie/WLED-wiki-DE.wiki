@@ -5,9 +5,9 @@ Sie können das spezifische Verhalten in den Synchronisierungseinstellungen fest
 
 Darüber hinaus gibt es in beiden Benutzeroberflächen einen schnellen Umschalter:
  
-** Klassische Benutzeroberfläche: ** Die Schaltfläche mit den beiden Kreispfeilen steuert die Synchronisierungsfunktion. Wenn der obere Pfeil leuchtet, akzeptiert die Software Synchronisierungspakete von anderen WLED-Geräten. Wenn der untere Pfeil leuchtet, werden eigene Änderungen an andere Geräte gesendet.
+**Klassische Benutzeroberfläche:** Die Schaltfläche mit den beiden Kreispfeilen steuert die Synchronisierungsfunktion. Wenn der obere Pfeil leuchtet, akzeptiert die Software Synchronisierungspakete von anderen WLED-Geräten. Wenn der untere Pfeil leuchtet, werden eigene Änderungen an andere Geräte gesendet.
 
-** Mobile Benutzeroberfläche: ** Es gibt einen "Sync Lights" -Schalter. Es wird nur geändert, ob Änderungen des aktuellen Geräts an andere Geräte gesendet werden. Synchronisierungspakete von anderen ESPs werden empfangen, sofern sie nicht in den Einstellungen deaktiviert sind.
+**Mobile Benutzeroberfläche:** Es gibt einen "Sync Lights" -Schalter. Es wird nur geändert, ob Änderungen des aktuellen Geräts an andere Geräte gesendet werden. Synchronisierungspakete von anderen ESPs werden empfangen, sofern sie nicht in den Einstellungen deaktiviert sind.
  
 Sie können WLED-Geräte (z. B. alle in einem Raum) einfach gruppieren, indem Sie den UDP-Port aller Geräte in dieser Gruppe ändern.
 
