@@ -153,8 +153,3 @@ Verwenden Sie beispielsweise, `PL=~` um zur nächsten Voreinstellung zu gelangen
 
 Sie können auch angeben, um wie viel der Wert geändert werden soll. Wenn Sie beispielsweise `A=~10` verwenden, wird die Helligkeit um 10 erhöht. Wenn Sie eine Zahl hinter `~` verwenden, wird der Wert abgeschnitten (sodass er nicht umbrochen wird, wenn die maximale Helligkeit eingestellt ist, hat `A=~10` keinen Effekt)
 
-Verwenden Sie beispielsweise, PL=~ um zur nächsten Voreinstellung zu gelangen. Wenn Sie nur ~ ohne Zahl verwenden wird der Wert um 1 erhöht, ~- wird er um 1 verringert. Der Wert wird dann umbrochen, wenn Sie also A=~- verwenden wird A bei 0 auf 255 gesetzt.
-
-For example, use PL=~ to go to the next preset. Using just ~ without a number will increase the value by 1, ~- will decrease it by 1. The value will then wrap around, so using A=~- when A is 0 will set A to 255.
-
-You can also specify by how much to change the value. For example, using A=~10 will increase the brightness by 10. In case of using a number behind ~, the value will clip (so it will not wrap around, if the maximum brightness is set, A=~10 will not have any effect)
