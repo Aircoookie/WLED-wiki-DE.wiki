@@ -8,16 +8,16 @@ Ab Version 0.8.4 unterstützt WLED die automatische Erkennung von MQTT durch die
 
 WLED wird bis zu sechs Themen abonnieren, um den Zustand der Lichter zu ändern.
 
-- ** [mqttDeviceTopic] ** \
+- **[mqttDeviceTopic]**\
   -> Senden Sie die Helligkeit als ASCII-Nummer 0-255 oder als Zeichenfolgen "ON", "OFF" und "T" (zum Umschalten).
-- ** [mqttDeviceTopic] / col ** \
+- **[mqttDeviceTopic]/col**\
   -> Farbe als HEX (#WWRRGGBB oder #RRGGBB) oder 32bit DEC senden. Hex hat '#', 'h' oder 'H' als Präfix.
-- ** [mqttDeviceTopic] / api ** \
+- **[mqttDeviceTopic]/api**\
   -> Senden Sie einen API-Aufruf (unter Verwendung der Syntax [HTTP API](https://github.com/Aircoookie/WLED-wiki-DE/wiki/HTTP-Anfrage-API)). Sie können den "Gewinn" weglassen und einfach z. FX = 73
 
-- ** [mqttGroupTopic] **
-- ** [mqttGroupTopic] / col **
-- ** [mqttGroupTopic] / api **
+- **[mqttGroupTopic]**  
+- **[mqttGroupTopic]/col**  
+- **[mqttGroupTopic]/api**
 
 Die Themenpfade [mqttDeviceTopic] und [mqttGroupTopic] können in den Synchronisierungseinstellungen angepasst werden.
 Wenn [mqttGroupTopic] leer gelassen wird, wird nichts abonniert. Ein leeres [mqttDeviceTopic] wird stattdessen durch das Standard "wled / macaddr" ersetzt.
@@ -28,13 +28,13 @@ UDP-Benachrichtigungen werden so gesendet, als ob die Änderung über die Benutz
 
 Darüber hinaus veröffentlicht WLED bei Lichtwechsel drei Themen für MQTT-Clients, um den Lichtstatus abzufragen.
 
-- ** [mqttDeviceTopic] / g ** \
+- **[mqttDeviceTopic]/g**\
   -> Enthält die aktuelle Helligkeit als ASCII-Nummer 0-255
 
-- ** [mqttDeviceTopic] / c ** \
+- **[mqttDeviceTopic]/c**\
   -> Enthält die aktuelle Farbe als HEX (#RRGGBB wenn Weiß 0 ist, sonst #WWRRGGBB)
 
-- ** [mqttDeviceTopic] / v ** \
+- **[mqttDeviceTopic]/v**\
   -> Enthält eine XML-API-Antwort (wie HTTP-API)
 
 Derzeit wird die Authentifizierung / Verschlüsselung nicht unterstützt.
