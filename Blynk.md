@@ -4,9 +4,9 @@ Mit Blynk können Sie Ihre Beleuchtung auch dann steuern, wenn Sie nicht mit Ihr
 
 **Installation**
 
-- Laden Sie die Blynk-App aus dem [Play Store] (https://play.google.com/store/apps/details?id=cc.blynk) oder dem [App Store] (https://itunes.apple.com) herunter / us / app / blynk-iot-für-arduino-esp32 / id808760481? mt = 8)
+- Laden Sie die Blynk-App aus dem [Play Store](https://play.google.com/store/apps/details?id=cc.blynk) oder dem [App Store](https://itunes.apple.com) herunter / us / app / blynk-iot-für-arduino-esp32 / id808760481? mt = 8)
 - Scannen Sie diesen QR-Code mit der App:
-! [] (https://image.ibb.co/d4ASAp/clone_936213617.png)
+![] (https://image.ibb.co/d4ASAp/clone_936213617.png)
 - Fügen Sie das Geräteauthentifizierungstoken, das Blynk an Ihre E-Mail sendet, in die WLED-Synchronisierungseinstellungen ein (nur ein ESP!).
 
 Sie können die Synchronisierungstaste in Blynk verwenden, um andere WLED-ESPs zu synchronisieren, genau wie bei den Web-Benutzeroberflächen!
