@@ -21,10 +21,10 @@ Sie können diese mit WLED kompatibel machen, wenn sie wie die meisten IR-Fernbe
 
 Schließen Sie zunächst Ihren ESP8266 an einen PC an und öffnen Sie den seriellen Arduino IDE-Monitor.
 Versuchen Sie, die Taste (n) zu drücken, die Sie programmieren möchten. Wenn Ihr Receiver richtig angeschlossen ist, sollte auf dem seriellen Monitor Folgendes angezeigt werden:
-`` `
+```
 IR recv
 0xFFDE10
-`` `
+```
 In diesem Beispiel ist "0xFFDE10" der Infrarotcode in HEX. Wenn Sie "0xFFFFFFFF" erhalten, wurde derselbe Code mehrmals empfangen. Tippen Sie nur für eine sehr kurze Zeit auf die Fernbedienungstaste.
 
 Öffnen Sie nun die Datei "ir_codes.h" und fügen Sie Ihren IR-Code hinzu, indem Sie beispielsweise "#define IRCUSTOM_MACRO1 0xFFDE10" hinzufügen.
