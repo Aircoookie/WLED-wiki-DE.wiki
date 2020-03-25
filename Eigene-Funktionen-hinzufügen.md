@@ -86,15 +86,15 @@ Veränderung
 zu
 `url = Befehl? 'http: // [Ihre ESP-IP-Adresse] / json / state': 'http: // [Ihre ESP-IP-Adresse] / json'; `
 
-** Wichtig: ** Vergessen Sie nicht, es vor dem Komprimieren der UI-Datei wieder zu ändern! Andernfalls funktioniert es bei keiner anderen WLED-Installation mit einer anderen IP-Adresse.
+**Wichtig:** Vergessen Sie nicht, es vor dem Komprimieren der UI-Datei wieder zu ändern! Andernfalls funktioniert es bei keiner anderen WLED-Installation mit einer anderen IP-Adresse.
 
 Um Ihre Änderungen vom internen Webserver zu übernehmen, müssen Sie diese oder ähnliche Schritte ausführen, um die Datei `index.html` zu komprimieren:
 
-- Gzip komprimiere die Datei. Ich verwende [diesen Online-Konverter] (https://online-converting.com/archives/convert-to-gzip/) und verwende die Einstellung "Diese Datei komprimieren, ausgeben - gz"
+- Gzip komprimiere die Datei. Ich verwende [diesen Online-Konverter](https://online-converting.com/archives/convert-to-gzip/) und verwende die Einstellung "Diese Datei komprimieren, ausgeben - gz"
 
 - Benennen Sie die Datei in "xxx.gz.png" um (ändern Sie den Dateityp in "Bild").
 
-- Konvertieren Sie es in ein Byte / Zeichen-Array im C-Stil. Ich verwende [diesen Konverter] (https://littlevgl.com/image-to-c-array), der für Bild-Sprites vorgesehen ist. Daher war der vorherige Schritt zum Ändern des Dateiformats erforderlich. Wählen Sie "Raw" als Farbformat.
+- Konvertieren Sie es in ein Byte / Zeichen-Array im C-Stil. Ich verwende [diesen Konverter](https://littlevgl.com/image-to-c-array), der für Bild-Sprites vorgesehen ist. Daher war der vorherige Schritt zum Ändern des Dateiformats erforderlich. Wählen Sie "Raw" als Farbformat.
 
 - Öffnen Sie die heruntergeladene .c-Datei in einem Texteditor, z. G. Editor ++. Wählen Sie den Inhalt des Arrays aus und ersetzen Sie den Inhalt des Arrays in `html_ui.h` durch diesen.
 
