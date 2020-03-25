@@ -129,14 +129,14 @@ Xavier A. A.
 [Blynk](https://github.com/blynkkk/blynk-library) library (compacted)   
 [E1.31](https://github.com/forkineye/E131) library by forkineye (modified)   
 [Espalexa](https://github.com/Aircoookie/Espalexa) by Aircoookie (modified)
-Viele der enthaltenen FastLED-Effekte sind modifizierte Versionen von [kriegsman] (https://gist.github.com/kriegsman/)!
+Viele der enthaltenen FastLED-Effekte sind modifizierte Versionen von [kriegsman](https://gist.github.com/kriegsman/)!
 
 [WebServer_tng](https://github.com/bbx10/WebServer_tng) by bbx10 (ESP32, up to 0.8.3) 
 [PubSubClient](https://github.com/knolleary/pubsubclient) by knolleary (modified, up to 0.8.3)  
 
 [![](https://img.shields.io/badge/badges-by%20shields.io-blue.svg?style=flat-square)](https://shields.io)   
 [iro.js](https://iro.js.org/) colorpicker by James Daniel!
-Klassische UI-Symbole von [Linearicons] (https://linearicons.com), erstellt von [Perxis] (https://perxis.com)!
+Klassische UI-Symbole von [Linearicons](https://linearicons.com), erstellt von [Perxis](https://perxis.com)!
 
 Wenn Sie in dieser Liste für einen Beitrag erscheinen möchten, den Sie geleistet haben, oder von dieser entfernt werden möchten, können Sie mich gerne kontaktieren!
 
