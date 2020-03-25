@@ -149,6 +149,6 @@ Mit dem Zeichen ~ können Sie einfach Werte relativ zu ihrem aktuellen Wert fest
 Dies wird derzeit für die folgenden Parameter unterstützt:
 A, R, G, B, W, R2, G2, B2, W2, FX, SX, IX, FP, PL
 
-Verwenden Sie beispielsweise PL=~, um zur nächsten Voreinstellung zu gelangen. Wenn Sie nur ~ ohne Zahl verwenden, wird der Wert um 1 erhöht, ~- wird er um 1 verringert. Der Wert wird dann umbrochen. Wenn Sie also A=~ verwenden, wird A bei 0 auf 255 gesetzt.
+Verwenden Sie beispielsweise PL=~, um zur nächsten Voreinstellung zu gelangen. Wenn Sie nur ~ ohne Zahl verwenden, wird der Wert um 1 erhöht, ~- wird er um 1 verringert. Der Wert wird dann umbrochen. Wenn Sie also A=~- verwenden, wird A bei 0 auf 255 gesetzt.
 
 Sie können auch angeben, um wie viel der Wert geändert werden soll. Wenn Sie beispielsweise A=~10 verwenden, wird die Helligkeit um 10 erhöht. Wenn Sie eine Zahl hinter ~ verwenden, wird der Wert abgeschnitten (sodass er nicht umbrochen wird, wenn die maximale Helligkeit eingestellt ist, hat A=~10 keinen Effekt)
