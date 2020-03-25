@@ -125,21 +125,21 @@ Dies ist die XML-Datei, die als Antwort auf jeden API-Aufruf gesendet wird.
 
 Parameter | Wertebereich | Beschreibung
 | --- | --- | --- |
-\ <ac> | 0 bis 255 | Master Helligkeit
-\ <cl> | 3x 0..255 | Primärfarbe RGB
-\ <cs> | 3x 0..255 | Sekundäres RGB
-\ <ns> | 0 oder 1 | Benachrichtigung Senden an
-\ <nr> | 0 oder 1 | Benachrichtigung Empfangen am
-\ <nl> | 0 oder 1 | Nachtlicht aktiv
-\ <nf> | 0 oder 2 | Nachtlicht verblassen Typ
-\ <nd> | 0 bis 255 | Nachtlichtverzögerung
-\ <nt> | 0 bis 255 | Helligkeit des Nachtlichtziels
-\ <fx> | 0 bis 73 | Effektindex
-\ <sx> | 0 bis 255 | Effektgeschwindigkeit
-\ <ix> | 0 bis 255 | Effektintensität
-\ <fp> | 0 bis 43 | FastLED-Palette
-\ <wv> | -1 bis 255 | Primärer Weißwert
-\ <ws> | 0 bis 255 | Sekundärweiß
-\ <md> | 0 oder 1 | RGB- oder HSB-UI-Modus
-\ <ds> | String 0..32 | Serverbeschreibung
+\<ac> | 0 bis 255 | Master Helligkeit
+\<cl> | 3x 0..255 | Primärfarbe RGB
+\<cs> | 3x 0..255 | Sekundäres RGB
+\<ns> | 0 oder 1 | Benachrichtigung Senden an
+\<nr> | 0 oder 1 | Benachrichtigung Empfangen am
+\<nl> | 0 oder 1 | Nachtlicht aktiv
+\<nf> | 0 oder 2 | Nachtlicht verblassen Typ
+\<nd> | 0 bis 255 | Nachtlichtverzögerung
+\<nt> | 0 bis 255 | Helligkeit des Nachtlichtziels
+\<fx> | 0 bis 73 | Effektindex
+\<sx> | 0 bis 255 | Effektgeschwindigkeit
+\<ix> | 0 bis 255 | Effektintensität
+\<fp> | 0 bis 43 | FastLED-Palette
+\<wv> | -1 bis 255 | Primärer Weißwert
+\<ws> | 0 bis 255 | Sekundärweiß
+\<md> | 0 oder 1 | RGB- oder HSB-UI-Modus
+\<ds> | String 0..32 | Serverbeschreibung
 
