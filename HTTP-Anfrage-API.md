@@ -143,12 +143,18 @@ Parameter | Wertebereich | Beschreibung
 \<md> | 0 oder 1 | RGB- oder HSB-UI-Modus
 \<ds> | String 0..32 | Serverbeschreibung
 
-## In- / Dekrementieren von Werten
+# In- / Dekrementieren von Werten
 
 Mit dem Zeichen ~ können Sie einfach Werte relativ zu ihrem aktuellen Wert festlegen.
 Dies wird derzeit für die folgenden Parameter unterstützt:
-A, R, G, B, W, R2, G2, B2, W2, FX, SX, IX, FP, PL
+`A, R, G, B, W, R2, G2, B2, W2, FX, SX, IX, FP, PL`
+
+Verwenden Sie beispielsweise, `PL=~` um zur nächsten Voreinstellung zu gelangen. Wenn Sie nur `~` ohne Zahl verwenden wird der Wert um 1 erhöht, `~-` wird er um 1 verringert. Der Wert wird dann umbrochen. Wenn Sie also `A=~-` verwenden wird A bei 0 auf 255 gesetzt.
+
+Sie können auch angeben, um wie viel der Wert geändert werden soll. Wenn Sie beispielsweise `A=~10` verwenden, wird die Helligkeit um 10 erhöht. Wenn Sie eine Zahl hinter `~` verwenden, wird der Wert abgeschnitten (sodass er nicht umbrochen wird, wenn die maximale Helligkeit eingestellt ist, hat `A=~10` keinen Effekt)
 
 Verwenden Sie beispielsweise, PL=~ um zur nächsten Voreinstellung zu gelangen. Wenn Sie nur ~ ohne Zahl verwenden wird der Wert um 1 erhöht, ~- wird er um 1 verringert. Der Wert wird dann umbrochen, wenn Sie also A=~- verwenden wird A bei 0 auf 255 gesetzt.
 
-Sie können auch angeben, um wie viel der Wert geändert werden soll. Wenn Sie beispielsweise A=~10 verwenden, wird die Helligkeit um 10 erhöht. Wenn Sie eine Zahl hinter ~ verwenden, wird der Wert abgeschnitten (sodass er nicht umbrochen wird, wenn die maximale Helligkeit eingestellt ist, hat A=~10 keinen Effekt)
+For example, use PL=~ to go to the next preset. Using just ~ without a number will increase the value by 1, ~- will decrease it by 1. The value will then wrap around, so using A=~- when A is 0 will set A to 255.
+
+You can also specify by how much to change the value. For example, using A=~10 will increase the brightness by 10. In case of using a number behind ~, the value will clip (so it will not wrap around, if the maximum brightness is set, A=~10 will not have any effect)
