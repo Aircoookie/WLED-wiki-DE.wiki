@@ -1,4 +1,4 @@
-WLED wurde so konzipiert, dass Sie sicher sein sollten, eine [Router-Port-Weiterleitung] (https://github.com/Aircoookie/WLED-wiki-DE/wiki/Fernzugriff-und-IFTTT) zu haben, um das System über das öffentliche Internet zu steuern . Auf dieser Seite erfahren Sie, was Sie von der Sicherheit von WLED erwarten können.
+WLED wurde so konzipiert, dass Sie sicher sein sollten, eine [Router-Port-Weiterleitung](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Fernzugriff-und-IFTTT) zu haben, um das System über das öffentliche Internet zu steuern . Auf dieser Seite erfahren Sie, was Sie von der Sicherheit von WLED erwarten können.
 
 ### TLDR - was tun?
 
