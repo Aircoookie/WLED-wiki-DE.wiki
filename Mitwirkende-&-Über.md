@@ -135,7 +135,7 @@ Viele der enthaltenen FastLED-Effekte sind modifizierte Versionen von [kriegsman
 [PubSubClient](https://github.com/knolleary/pubsubclient) by knolleary (modified, up to 0.8.3)  
 
 [![](https://img.shields.io/badge/badges-by%20shields.io-blue.svg?style=flat-square)](https://shields.io)   
-[iro.js](https://iro.js.org/) colorpicker by James Daniel!
+[iro.js](https://iro.js.org/) colorpicker by James Daniel!  
 Klassische UI-Symbole von [Linearicons](https://linearicons.com), erstellt von [Perxis](https://perxis.com)!
 
 Wenn Sie in dieser Liste für einen Beitrag erscheinen möchten, den Sie geleistet haben, oder von dieser entfernt werden möchten, können Sie mich gerne kontaktieren!
