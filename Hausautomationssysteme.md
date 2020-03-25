@@ -22,13 +22,13 @@ Bitte sehen Sie https://www.indigodomo.com/pluginstore/214/!
 
 WLED kann mithilfe der Integrationen im Home Assistant-Frontend konfiguriert werden.
 
-Menü: ** Konfiguration ** -> ** Integrationen **.
+Menü: **Konfiguration** -> **Integrationen**.
 
 In den meisten Fällen werden die WLED-Geräte vom Home Assistant automatisch erkannt. Diese automatisch erkannten WLED-Geräte werden auf der Integrationsseite aufgelistet.
 
 Wenn das WLED-Gerät aus irgendeinem Grund (z. B. aufgrund mangelnder mDNS-Unterstützung in Ihrem Netzwerk) nicht erkannt wird, kann es manuell hinzugefügt werden.
 
-Klicken Sie auf das Pluszeichen, um eine Integration hinzuzufügen, und klicken Sie auf ** WLED **. Nach Abschluss des Konfigurationsablaufs wird die WLED
+Klicken Sie auf das Pluszeichen, um eine Integration hinzuzufügen, und klicken Sie auf **WLED**. Nach Abschluss des Konfigurationsablaufs wird die WLED
 Integration verfügbar sein.
 
 ### MQTT verwenden
