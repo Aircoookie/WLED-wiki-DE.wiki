@@ -59,7 +59,7 @@ seg.mode = myFxI;
 seg.speed = mySpeed;
 seg.intensity = myIntensity;
 seg.palette = myPaletteId;
-`` `
+```
 Beachten Sie, dass dies ab 0.8.6 keine Schnittstellenaktualisierungen mehr verursacht. Dafür müssen Sie noch 'colorUpdated (1)' verwenden.
 
 ### Benutzerdefinierte Effekte erstellen
