@@ -50,7 +50,7 @@ Dies kann sehr nützlich sein für hochgradig angepasste Installationen, Uhren, 
 Verwenden Sie zum Festlegen eines Segments `strip.setSegment (id, start, stop);`, wobei _id_ die Segment-ID ist, _start_ die erste LED des Segments und _stop_ die LED nach der letzten im Segment ist.
 
 Verwenden Sie zum Bearbeiten der Konfiguration eines Segments Folgendes:
-`` `cpp
+```cpp
 WS2812FX :: Segment & seg = strip.getSegment (id);
 // Farbe setzen (i = 0 ist primär, i = 1 sekundär i = 2 tertiär)
 seg.colors [i] = ((myWhite << 24) | ((myRed & 0xFF) << 16) | ((myGreen & 0xFF) << 8) | ((myBlue & 0xFF)));
