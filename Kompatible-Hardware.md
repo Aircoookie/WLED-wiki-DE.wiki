@@ -15,3 +15,18 @@ Name | Chip | Beschreibung | Kompatibilität
 ESP-01 | ESP8266 | Eine der ersten und billigsten verfügbaren ESP8266-Karten. ** _ Nicht empfohlen für WLED _ ** (benötigt externen USB / seriellen Chip, Spannungswandler, hat nur 1 MB Flash, so dass bald keine drahtlosen Updates mehr möglich sind) | x
 [D1 Mini-ESP32](https://acrobotic.com/products/acr-00024) | ESP32 | Ein schönes kompaktes ESP32-Entwicklungsboard. D1 mini kompatibles Layout. | ✓
 NodeMCU-32s | ESP32 | Das am häufigsten verwendete ESP32-Entwicklungsboard. Funktioniert gut, je nach Karte müssen Sie möglicherweise die "Boot" -Taste drücken, während USB blinkt | ✓
+[Luminxa v2.2.2](https://luminxa.com/product/luminxa-2-2-2/) | ESP32 | ESP32 Basisplatine mit 12 integrierten WS2812-LEDs (6 auf jeder Seite) + Gyro-Sensor 
+## Nützliche Boards und Addons
+
+Name | Beschreibung
+|---|---|
+[QuinLED Dig-Uno](https://quinled.info/2018/09/15/quinled-dig-uno/) | DIY Board für digitales LED-Betrieb. Integrierter Pegelumsetzer, Temperatursensoroption, 12-V-Kompatibilität, Pull-Up / Down-GPIO und Sicherheitsfunktionen. Funktioniert mit Wemos D1 Mini und ESP32-Karten im D1-Stil.
+[WLED Wemos shield](https://github.com/srg74/WLED-wemos-shield) | DIY Board 100% kompatibel mit WLED Projekt. Integrierter Pegelumsetzer, Sicherung für LED-Streifen, rücksetzbare Sicherung für Entwicklungsplatine, freiliegende I2C-Schnittstelle für Anzeige oder Sensoren, Relais für Energieeinsparung und Temperatursensor. Funktioniert mit Wemos D1 Mini und ESP32-Karten im D1-Stil.
+[WLED wasserdichter Controller mit externer Antenne](https://github.com/srg74/Controller-for-WLED-firmware) | DIY-Board für den dauerhaften Einsatz im Freien und für eine Wi-Fi-Verbindung mit größerer Reichweite. Keine SMD-Komponenten bedeuten für Heimwerker ein einfacheres Löten. 100% kompatibel mit WLED-Projekt. Pegelumsetzer, Sicherung für LED-Streifen, rücksetzbare Sicherung für Wi-Fi-Modul, freiliegende I2C-Schnittstelle für Anzeige oder Sensoren, Relais für Energieeinsparung und Temperatursensor. Aufbauend auf dem ESP-07S-Modul.
+[Wemos D1 mini Level Shifter Shield](https://www.tindie.com/products/jasoncoon/wemos-d1-mini-esp8266-level-shifter-mini-shield/) | Ein Level Shifter Shield (74HCT125) - by Evil Genius Labs LLC.
+
+## USB/TTL Adapter
+
+Name | Description
+|---|---|
+[CH340](https://www.aliexpress.com/item/32761423124.html) | CH340-Modul anstelle von CP2102, PL2303 oder FTDI / FTDT. Der CH340 kann je nach Kartentyp mehr Strom liefern, der während des Flash-Vorgangs benötigt wird. Das Timing ist auch viel stabiler. ** Für Karten mit integriertem USB / TTL-Adapter wird dies NICHT benötigt **
