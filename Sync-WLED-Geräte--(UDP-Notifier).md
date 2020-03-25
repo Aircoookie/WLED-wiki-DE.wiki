@@ -47,7 +47,7 @@ Byte-Index | Var Name | Beschreibung | Notifier-Version
 
 * Das Benachrichtigungsprotokoll wird nur verwendet, wenn dieses Byte 0 ist. Andernfalls eines der Protokolle [UDP Realtime](https://github.com/Aircoookie/WLED-wiki-DE/wiki/UDP-Echtzeit-Steuerung) wird verwendet.
 
-** Die Variable callMode gibt den Grund für die Benachrichtigung an.
+* Die Variable callMode gibt den Grund für die Benachrichtigung an.
 Jedes Farbupdate kann eine Benachrichtigung auslösen.
 
 callMode | Beschreibung | Verhalten
