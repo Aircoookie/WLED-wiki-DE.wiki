@@ -13,7 +13,8 @@ Alle, die Sie auf der Seite der Mitwirkenden sehen, und:
 [@wiesendaniel] (https://github.com/wiesendaniel) hat die Konfiguration für die PlatformIO IDE hinzugefügt!
 [@YeonV] (https://github.com/YeonV) lieferte die erste HomeAssistant MQTT-Lichtkonfiguration!
 
-### Tests, Mitwirkende und Unterstützer47 Products  
+### Tests, Mitwirkende und Unterstützer
+47 Produkte  
 Allan McN.  
 Andrew G.  
 Anton A.  
