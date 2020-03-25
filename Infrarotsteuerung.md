@@ -6,7 +6,7 @@ Ein spezielles Infrarot-Empfängermodul ist erforderlich.
 Der Standard-Sensor-Pin ist GPIO4. Es kann in `NpbWrapper.h` geändert werden
 
 ### Unterstützte IR-Fernbedienungen
-Um die IR-Fernbedienung zu verwenden, gehen Sie zu "Einstellungen", "Schnittstellen synchronisieren" und ändern Sie den Wert für "Infrarotempfängertyp" entsprechend dem IR-Fernbedienungstyp der folgenden Liste:
+Um die IR-Fernbedienung zu verwenden, gehen Sie zu `Einstellungen`, `Schnittstellen synchronisieren` und ändern Sie den Wert für `Infrarotempfängertyp` entsprechend dem IR-Fernbedienungstyp der folgenden Liste:
 1. weiße 24-Tasten-IR-Fernbedienung mit R-, G-, B + 12-Farbtönen
 2. weiße 24-Tasten-IR-Fernbedienung mit CT + / CT- Tasten
 3. blaue IR-Fernbedienung mit 40 Tasten und Tasten für 25%, 50%, 75% und 100%
