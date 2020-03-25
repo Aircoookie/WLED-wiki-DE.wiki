@@ -43,7 +43,7 @@ Byte-Index | Var Name | Beschreibung | Notifier-Version
 17 | Übergangsverzögerung | Übergangsdauer Upper | 4
 18 | Übergangsverzögerung | Übergangsdauer niedriger | 4
 19 | effectPalette | FastLED-Palette | 5
-20-23 | - | Nullen | - -
+20-23 | - | Nullen | -
 
 * Das Benachrichtigungsprotokoll wird nur verwendet, wenn dieses Byte 0 ist. Andernfalls eines der Protokolle [UDP Realtime](https://github.com/Aircoookie/WLED-wiki-DE/wiki/UDP-Echtzeit-Steuerung) wird verwendet.
 
