@@ -26,18 +26,18 @@ Byte-Index | Var Name | Beschreibung | Notifier-Version
 0 | - | Paket Zweck Byte * | 0
 1 | callMode | Paketgrund ** | 0
 2 | bri | Master Helligkeit | 0
-3 | col [0] | Primärer roter Wert | 0
-4 | col [1] | Primärer grüner Wert | 0
-5 | col [2] | Primärer blauer Wert | 0
+3 | col[0] | Primärer roter Wert | 0
+4 | col[1] | Primärer grüner Wert | 0
+5 | col[2] | Primärer blauer Wert | 0
 6 | nightlightActive | Nachtlicht läuft? | 0
 7 | nightlightDelayMins | Nachtlichtzeit | 0
 8 | effectCurrent | Effektindex | 0
 9 | effectSpeed ​​| Effektgeschwindigkeit | 0
 10 | weiß | Primärer Weißwert | 1
 11 | - | Versionsbyte *** | 1
-12 | colSec [0] | Sekundärer roter Wert | 2
-13 | colSec [1] | Sekundärer grüner Wert | 2
-14 | colSec [2] | Sekundärer blauer Wert | 2
+12 | colSec[0] | Sekundärer roter Wert | 2
+13 | colSec[1] | Sekundärer grüner Wert | 2
+14 | colSec[2] | Sekundärer blauer Wert | 2
 15 | whiteSec | Sekundärer Weißwert | 2
 16 | effectIntensity | Effektintensität | 3
 17 | Übergangsverzögerung | Übergangsdauer Upper | 4
