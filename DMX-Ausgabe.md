@@ -13,7 +13,7 @@ Ab Version 0.9.2 unterstützt WLED die DMX-Ausgabe über MAX485. Dies ist ideal 
 Damit die DMX-Funktion funktioniert, müssen Sie WLED aus dem Quellcode kompilieren. Es ist keine große Sache, Sie können es schaffen! [Hier](https://github.com/Aircoookie/WLED/wiki) ist die Kurzanleitung. Dort finden Sie den Abschnitt "Ich möchte WLED ändern".
 
 1. Stellen Sie sicher, dass Sie die neueste Version von WLED ohne Probleme kompilieren können. Dann fahre fort.
-2. Damit die DMX-Ausgabe funktioniert, benötigen Sie die [ESP-Dmx-Bibliothek] (https://github.com/Rickgg/ESP-Dmx).
+2. Damit die DMX-Ausgabe funktioniert, benötigen Sie die [ESP-Dmx-Bibliothek](https://github.com/Rickgg/ESP-Dmx).
 
 3. Sobald dies installiert ist, müssen Sie die Leitung ändern
    `// # definiere WLED_ENABLE_DMX`
