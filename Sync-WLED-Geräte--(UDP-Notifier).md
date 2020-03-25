@@ -1,7 +1,7 @@
 ### Verwendung
 
-Die UDP-Benachrichtigungsfunktion von WLED erleichtert die Synchronisierung mehrerer Lichter mit derselben Farbe / demselben Effekt, die standardmäßig aktiviert ist.
-Sie können das spezifische Verhalten in den Synchronisierungseinstellungen festlegen und auswählen, ob alle Aspekte oder nur Helligkeit / Farbe / Effekte angewendet werden sollen.
+Die UDP-Benachrichtigungsfunktion von WLED erleichtert die Synchronisierung mehrerer Lichter mit derselben Farbe/Effekt, die standardmäßig aktiviert ist.
+Sie können das spezifische Verhalten in den Synchronisierungseinstellungen festlegen und auswählen, ob alle Aspekte oder nur Helligkeit/Farbe/Effekte angewendet werden sollen.
 
 Darüber hinaus gibt es in beiden Benutzeroberflächen einen schnellen Umschalter:
  
