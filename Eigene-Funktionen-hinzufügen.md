@@ -16,7 +16,7 @@ Wenn Sie wissen, was Sie tun, können Sie den Wert einer in `wled00.ino` deklari
 Für grundlegende Farb- und Helligkeitsänderungen sind diese jedoch die wichtigsten:
 
 Variablenname | Geben Sie | ein Zweck
---- | --- | --- ---.
+--- | --- | ---
 bri | Byte (0-255) | Master-Helligkeit (0 ist ausgeschaltet, 255 ist maximal)
 col [0] | Byte (0-255) | Roter Farbwert
 col [1] | Byte (0-255) | Grüner Farbwert
