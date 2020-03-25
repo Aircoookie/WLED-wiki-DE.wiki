@@ -1,4 +1,4 @@
-Dies ist die Sitemap des Modulservers.
+Dies ist das Seitenverzeichnis des Modulservers.
 Zugriff mit \<ESP-IP\>/Pfad (Beispiel: **192.168.8.4/settings**)
 
  Pfad | Beschreibung | OTA-Rechte erforderlich | Seit Version
