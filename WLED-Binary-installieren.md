@@ -11,8 +11,8 @@ esptool.py write_flash 0x0 /tmp/WLED_x.x.x_ESP8266.bin
 x.x.x durch die geladene Versions Nummer ersetzen.  
 Für Linux wäre es sonst auch ./ und nicht .\  
 
-- Führen Sie diesen Befehl aus:
-ESP8266
+- ESP8266: Führen Sie diesen Befehl aus
+
 ```
 esptool.py write_flash 0x0 .\WLED_XXX.bin
 ```
