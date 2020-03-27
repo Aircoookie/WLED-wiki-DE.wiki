@@ -2,7 +2,7 @@
 
 - Befolgen Sie zunächst die Schritte zum Installieren von esptool.py [hier](https://github.com/espressif/esptool).
 - Laden Sie die neueste [Release Binärdatei](https://github.com/Aircoookie/WLED/releases) herunter!
-- Stellen Sie sicher, dass nur ein ESP-Gerät / Mikrocontroller an Ihren Computer angeschlossen ist! Andernfalls könnten Sie versehentlich den falschen überschreiben. Wenn Sie die serielle Schnittstelle kennen, können Sie nach nach `write_flash` auch das Attribut `-port COM3` hinzufügen
+- Stellen Sie sicher, dass nur ein ESP-Gerät / Mikrocontroller an Ihren Computer angeschlossen ist! Andernfalls könnten Sie versehentlich den falschen überschreiben. Wenn Sie die serielle Schnittstelle kennen, können Sie nach nach `write_flash` auch das Attribut `-port COM3` hinzufügen, COM3 kann abweichen ersetzen Sie es durch ihre Schnittstelle.
 
 Anstelle des .\ kann man auch eine Pfad Angabe verwenden, dann muss man sich nicht im gleichen Verzeichnis befinden.  
 Beispiel für Linux:  
