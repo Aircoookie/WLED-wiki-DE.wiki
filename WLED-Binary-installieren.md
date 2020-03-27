@@ -5,7 +5,7 @@
 - Stellen Sie sicher, dass nur ein ESP-Gerät / Mikrocontroller an Ihren Computer angeschlossen ist! Andernfalls könnten Sie versehentlich den falschen überschreiben. Wenn Sie die serielle Schnittstelle kennen, können Sie nach nach `write_flash` auch das Attribut `-port COM3` hinzufügen
 
 Anstelle des .\ kann man auch eine Pfad Angabe verwenden, dann muss man sich nicht im gleichen Verzeichnis befinden.  
-Beispiel für Linux:
+Beispiel für Linux:  
 WLED_x.x.x_ESP8266.bin hat man nach /tmp geladen.  
 esptool.py write_flash 0x0 /tmp/WLED_x.x.x_ESP8266.bin  
 x.x.x durch die geladene Versions Nummer ersetzen.  
