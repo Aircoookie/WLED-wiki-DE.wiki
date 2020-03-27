@@ -3,18 +3,26 @@
 - Befolgen Sie zunächst die Schritte zum Installieren von esptool.py [hier](https://github.com/espressif/esptool).
 - Laden Sie die neueste [Release Binärdatei](https://github.com/Aircoookie/WLED/releases) herunter!
 - Stellen Sie sicher, dass nur ein ESP-Gerät / Mikrocontroller an Ihren Computer angeschlossen ist! Andernfalls könnten Sie versehentlich den falschen überschreiben. Wenn Sie die serielle Schnittstelle kennen, können Sie nach nach `write_flash` auch das Attribut `-port COM3` hinzufügen
+
+Anstelle des .\ kann man auch eine Pfad Angabe verwenden, dann muss man sich nicht im gleichen Verzeichnis befinden.
+Beispiel für Linux:
+WLED_x.x.x_ESP8266.bin hat man nach /tmp geladen.
+esptool.py write_flash 0x0 /tmp/WLED_x.x.x_ESP8266.bin
+x.x.x durch die geladene Versions Nummer ersetzen.
+Für Linux wäre es sonst auch ./ und nicht .\
+
 - Führen Sie diesen Befehl aus:
 ESP8266
 ```
-esptool.py write_flash 0x0. \WLED_XXX.bin
+esptool.py write_flash 0x0 .\WLED_XXX.bin
 ```
 ESP32 (Sie müssen einen Bootloader installiert haben)
 ```
-esptool.py write_flash 0x10000. \WLED_XXX.bin
+esptool.py write_flash 0x10000 .\WLED_XXX.bin
 ```
 Wenn der ESP32 neu ist, müssen Sie zuerst den Bootloader flashen. Dies ist nicht erforderlich, wenn zuvor eine Arduino-Sketch darauf ausgeführt wurde. Sie finden die Bootloader-Datei in den Assets für die Version 0.9.1.
 ```
-esptool.py write_flash 0x0. \esp32_bootloader.bin
+esptool.py write_flash 0x0 .\esp32_bootloader.bin
 ```
 Wenn auf esptool.py "Verbinden ..." angezeigt wird, müssen Sie bei einigen ESP32-Boards die "Boot"-Taste gedrückt halten (einige Sekunden rechts vom USB-Anschluss).
 - Wenn Probleme auftreten, führen Sie diesen Befehl aus, bevor Sie "write_flash" erneut versuchen (Hinweis: Dadurch werden alle auf dem ESP gespeicherten Einstellungen gelöscht!)
