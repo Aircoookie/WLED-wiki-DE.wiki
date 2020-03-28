@@ -103,6 +103,7 @@
 | 98 | Prozent | Leuchtet einen Prozentsatz des Segments auf Prozentsatz | Prozentsatz
 | 99 | Wellen Regenbogen | Wie Welligkeit, aber mit einem schwach beleuchteten wechselnden Hintergrund | Rate der neuen Wellen
 | 100 | Herzschlag | Pulsierender Rhythmus ähnlich einem Herzschlag | -
+| 101 | Pacifica | Sanfte, blaugrüne Meereswellen (derzeit eine Farbpalette) | Intensität der Wellen
 
 ### Paletten
 
