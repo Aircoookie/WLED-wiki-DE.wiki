@@ -8,9 +8,9 @@ Bitte verwenden Sie eine anständige und neutrale Beschreibung, wenn Sie Dinge z
 
 Name | Chip | Beschreibung | Kompatibilität
 | --- | --- | --- | - |
-[Wemos D1 mini](https://docs.wemos.cc/en/latest/d1/d1_mini.html) | ESP8266 | Ein erschwingliches ESP8266-Entwicklungsboard. Aircoookies Empfehlung, WLED auszuführen. Aktuelle Version: 3.1.0 | ✓
+[Wemos D1 mini](https://docs.wemos.cc/en/latest/d1/d1_mini.html) | ESP8266 | Ein erschwingliches ESP8266-Entwicklungsboard. Aircoookies Empfehlung, für WLED. Aktuelle Version: 3.1.0 | ✓
 [Wemos D1 mini Pro](https://docs.wemos.cc/en/latest/d1/d1_mini_pro.html) | ESP8266 | Eine neuere Entwicklungsplatine mit externem Antennenanschluss. Funktioniert sehr gut mit WLED. Aktuelle Version: 2.0.0 | ✓
-[NodeMCU](https://github.com/nodemcu/nodemcu-devkit-v1.0) | ESP8266 | Ein weiteres beliebtes ESP8266-Entwicklungsboard. Etwas größer als der D1 und mit vorgelöteten Stiften. Es gibt mehrere Versionen mit geringfügigen Unterschieden, nicht alle werden getestet. | ✓
+[NodeMCU](https://github.com/nodemcu/nodemcu-devkit-v1.0) | ESP8266 | Ein weiteres beliebtes ESP8266-Entwicklungsboard. Etwas größer als der D1 und mit vorgelöteten Stiften. Es gibt mehrere Versionen mit geringfügigen Unterschieden, nicht alle wurden getestet. | ✓
 [Heltec WiFi Kit 8](https://heltec.org/project/wifi-kit-8/) | ESP8266 | Eine weitere Alternative zur ESP8266-Karte. OLED-Display 128X32 Pixel, Ladegerät an Bord. Fast die gleiche Funktionalität und der gleiche Preis wie das Wemos-Board. Plus kann in Projekten mit externen Batterien verwendet werden. | ✓
 ESP-01 | ESP8266 | Eine der ersten und billigsten verfügbaren ESP8266-Karten. ** _ Nicht empfohlen für WLED _ ** (benötigt externen USB / seriellen Chip, Spannungswandler, hat nur 1 MB Flash, so dass bald keine drahtlosen Updates mehr möglich sind) | x
 [Shelly RGBW2](https://shelly.cloud/wifi-smart-shelly-rgbw-2/) | ESP8266 | Für "analoge" LED-Verwendung! Läuft mit 12-24VDC. Eine Taste und ein Eingang.
