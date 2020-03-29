@@ -14,6 +14,7 @@ Name | Chip | Beschreibung | Kompatibilität
 [Heltec WiFi Kit 8](https://heltec.org/project/wifi-kit-8/) | ESP8266 | Eine weitere Alternative zur ESP8266-Karte. OLED-Display 128X32 Pixel, Ladegerät an Bord. Fast die gleiche Funktionalität und der gleiche Preis wie das Wemos-Board. Plus kann in Projekten mit externen Batterien verwendet werden. | ✓
 ESP-01 | ESP8266 | Eine der ersten und billigsten verfügbaren ESP8266-Karten. ** _ Nicht empfohlen für WLED _ ** (benötigt externen USB / seriellen Chip, Spannungswandler, hat nur 1 MB Flash, so dass bald keine drahtlosen Updates mehr möglich sind) | x
 [Shelly RGBW2](https://shelly.cloud/wifi-smart-shelly-rgbw-2/) | ESP8266 | Für "analoge" LED-Verwendung! Läuft mit 12-24VDC. Eine Taste und ein Eingang.
+[H803 WiFi](https://github.com/srg74/WLED/wiki/H803WiFi) | ESP8266 | ESP8266EX-basierter Controller mit Pegelumsetzer im Inneren. Daten-Pin GPIO1 Takt-Pin GPIO14. Getestet mit WS2813 Strip und WLED v0.9.1 Build 2003262.
 [D1 Mini-ESP32](https://acrobotic.com/products/acr-00024) | ESP32 | Ein schönes kompaktes ESP32-Entwicklungsboard. D1 mini kompatibles Layout. | ✓
 NodeMCU-32s | ESP32 | Das am häufigsten verwendete ESP32-Entwicklungsboard. Funktioniert gut, je nach Karte müssen Sie möglicherweise die "Boot" -Taste drücken, während USB blinkt | ✓
 [Luminxa v2.2.2](https://luminxa.com/product/luminxa-2-2-2/) | ESP32 | ESP32 Basisplatine mit 12 integrierten WS2812-LEDs (6 auf jeder Seite) + Gyro-Sensor 
