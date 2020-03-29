@@ -3,15 +3,15 @@ Diese Seite soll die Arbeit aller Menschen ehren, die dazu beigetragen haben, WL
 ### Direkte Mitwirkende am WLED-Code
 Alle, die Sie auf der Seite der Mitwirkenden sehen, und:
 
-[@debsahu](https://github.com/debsahu) stellte die HomeAssistant-Autodiscovery und viel Hilfe bei PIO zur Verfügung!
-[@frenck](https://github.com/frenck) hat eine erstaunliche, stabile und funktionsreiche native Integration mit HomeAssistant durchgeführt!
-[@photocromax]() hilft dabei, die Live-Visualisierungsfunktion zum Leben zu erwecken, und hat dem Dokument eine GIF-Vorschau hinzugefügt!
-[@raymiec](https://github.com/raymiec) arbeitet derzeit an der Erstellung der besten Clients für Android und iOS!
-[@StormPie](https://github.com/stormpie), der Schöpfer der fantastischen mobilen Benutzeroberfläche!
-[@timothybrown](https://github.com/timothybrown) hat die MQTT-Authentifizierung hinzugefügt!
-[@ viknet365](https://github.com/viknet365) hat den Meteor-Effekt portiert!
-[@wiesendaniel](https://github.com/wiesendaniel) hat die Konfiguration für die PlatformIO IDE hinzugefügt!
-[@YeonV](https://github.com/YeonV) lieferte die erste HomeAssistant MQTT-Lichtkonfiguration!
+[@debsahu](https://github.com/debsahu) stellte die HomeAssistant-Autodiscovery und viel Hilfe bei PIO zur Verfügung!  
+[@frenck](https://github.com/frenck) hat eine erstaunliche, stabile und funktionsreiche native Integration mit HomeAssistant durchgeführt!  
+[@photocromax]() hilft dabei, die Live-Visualisierungsfunktion zum Leben zu erwecken, und hat dem Dokument eine GIF-Vorschau hinzugefügt!  
+[@raymiec](https://github.com/raymiec) arbeitet derzeit an der Erstellung der besten Clients für Android und iOS!  
+[@StormPie](https://github.com/stormpie), der Schöpfer der fantastischen mobilen Benutzeroberfläche!  
+[@timothybrown](https://github.com/timothybrown) hat die MQTT-Authentifizierung hinzugefügt!  
+[@ viknet365](https://github.com/viknet365) hat den Meteor-Effekt portiert!  
+[@wiesendaniel](https://github.com/wiesendaniel) hat die Konfiguration für die PlatformIO IDE hinzugefügt!  
+[@YeonV](https://github.com/YeonV) lieferte die erste HomeAssistant MQTT-Lichtkonfiguration!  
 
 ### Tests, Mitwirkende und Unterstützer
 47 Produkte  
