@@ -9,7 +9,7 @@ Controller verwenden die WLED-API, um die aktuellen Lichteinstellungen zu änder
 | --- | --- |
 [Home Assistant](https://www.home-assistant.io/integrations/wled/) | Vielseitiges und funktionsreiches Hausautomationssystem. Out-of-the-Box-WLED-Integration mit automatischer Erkennung.
 [IObroker-Adapter](https://github.com/iobroker-community-adapters/ioBroker.wled) | IObroker ist ein weiteres gutes Hausautomationssystem mit einem WLED-Adapter.
-[openHAB](https://community.openhab.org/t/wled-a-binding-for-controlling-led-strips-and-strings-from-an-opensource-esp8266-project/87286) | Ein weiteres professionelleres Hausautomationssystem mit vielen Funktionen. WLED-Integration leicht gemacht. <a href="https://community.openhab.org/t/solved-wled-please-make-this-work-in-openhab/82783"> Link 2 </a> |
+[openHAB](https://community.openhab.org/t/wled-a-binding-for-controlling-led-strips-and-strings-from-an-opensource-esp8266-project/87286) | Ein weiteres professionelleres Hausautomationssystem mit vielen Funktionen. WLED-Integration leicht gemacht. <a href="https://community.openhab.org/t/solved-wled-please-make-this-work-in-openhab/82783"> Link 2 </a> | | [node-red-contrib-wled](https://flows-new.nodered.org/node/node-red-contrib-wled) | [Node-RED](https://nodered.org) Knoten für WLED |
 
 ## Quellen
 Quellprogramme erzeugen Lichtdaten und streamen sie in Echtzeit an WLED.
