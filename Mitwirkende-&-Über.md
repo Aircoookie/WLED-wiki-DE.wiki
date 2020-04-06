@@ -18,6 +18,7 @@ Alle, die Sie auf der Seite der Mitwirkenden sehen, und:
 Allan McN.  
 Andrew G.  
 Anton A.  
+Brendan W.   
 Bryan H.   
 Christian K.   
 Cody M.  
@@ -28,6 +29,7 @@ Dale L.
 David C.  
 David M.   
 [@Def3nder](https://github.com/Def3nder)    
+Dennis H.   
 Dinos P.   
 Donn L.   
 Duane B.   
@@ -54,6 +56,7 @@ itechspar
 Jacob D.   
 James W.   
 Jason C.   
+Jason S.   
 Jens   
 Jeremy D.  
 Jim P.  
@@ -79,6 +82,7 @@ Michael B.
 Michael E.   
 Max H.  
 Menno V.  
+Nathan Y.   
 Niels L.   
 Nigel H.  
 Pascal B.  
@@ -91,6 +95,7 @@ Primoz
 Quindor   
 Ralph U.  
 Ralph W.   
+Raoul T.   
 Rob K.  
 Rüdiger H.  
 Ruperto C.  
@@ -112,7 +117,7 @@ Tobias B.
 Volker B.  
 Vyacheslav A.  
 Xavier A. A.  
-[@xxMonkeyxx](https://github.com/xxMonkeyxx) 
+[@xxMonkeyxx](https://github.com/xxMonkeyxx)   
 
 ### Verwendete Bibliotheken und Abhängigkeiten
 [ESP8266](https://github.com/esp8266/Arduino)/[ESP32](https://github.com/espressif/arduino-esp32) Arduino Core   
