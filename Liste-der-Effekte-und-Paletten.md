@@ -8,9 +8,9 @@
 | 3 | Wipe | Schaltet zwischen primären und sekundären LEDs um, wechselt nacheinander von Anfang bis Ende <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_3.gif) | Glättung
 | 4 | Wipe Zufällig | Wie Wipe, verwendet jedoch zufällige Farben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_4.gif) | Glättung
 | 5 | Zufällige Farben | Wendet eine neue zufällige Farbe auf alle LEDs an <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_5.gif) | Dauer des Verblassens zwischen den Farben
-| 6 | Sweep | Schaltet zwischen primären und sekundären LEDs um und wechselt die LEDs nacheinander. Beginnen Sie mit dem Starten. <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_6.gif) | Glättung
+| 6 | Sweep | Schaltet zwischen primären und sekundären LEDs um und wechselt die LEDs nacheinander. <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_6.gif) | Glättung
 | 7 | Dynamisch | Setzt jede LED auf eine zufällige Farbe <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_7.gif) | 0-127: Einzelne LED einstellen 128-255: Alle LEDs einstellen
-| 8 | Colorloop | Wechseln alle LEDs durch die Regenbogenfarben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_8.gif) | 0-127: Pastellfarben 128-255: Gesättigte Farben
+| 8 | Colorloop | Wechselt alle LED's durch die Regenbogenfarben <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_8.gif) | 0-127: Pastellfarben 128-255: Gesättigte Farben
 | 9 | Regenbogen | Zeigt Regenbogenfarben entlang des gesamten Streifens an <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_9.gif) | Anzahl der Regenbogen
 | 10 | Scan | Ein einzelnes primärfarbenes Licht wandert zwischen Anfang und Ende <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_10.gif) | Punktgröße scannen
 | 11 | Dual Scan | Wie Scan, verwendet jedoch zwei Lichter <br />![](https://github.com/photocromax/WLED-live-visualizations/blob/master/GIF/FX_11.gif) | Punktgröße scannen
