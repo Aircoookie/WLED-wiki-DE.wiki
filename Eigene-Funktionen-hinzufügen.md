@@ -28,7 +28,7 @@ Nach dem Aktualisieren der Farbe müssen Sie die Methode `colorUpdated (int)` au
 ### Zeitliche Koordinierung
 
 Wenn Sie nur eine einfache Änderung wünschen, die ein Timing erfordert (z. B. das Senden einer Anfrage alle 2 Sekunden), verwenden Sie bitte niemals die Funktion `delay ()` in Ihrer `userLoop ()`! Es blockiert alles andere und WLED reagiert nicht mehr und die Effekte funktionieren nicht mehr! Versuchen Sie stattdessen Folgendes:
-`` `cpp
+```cpp
 long lastTime = 0;
 int delayMs = 2000; // Wir wollen alle 2 Sekunden etwas machen
 
@@ -40,7 +40,7 @@ void userLoop ()
     // mache alle 2 Sekunden etwas, was du machen willst
   }}
 }}
-`` `
+```
 
 ### Interne Segment-API
 
