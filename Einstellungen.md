@@ -25,7 +25,7 @@ WiFi Schlaf | J / N | Das Deaktivieren des WLAN-Schlafes kann die Zuverlässigke
 
 ## LED Einstellungen
 
-Diese Unterseite duent der Konfiguration Ihrer LED's
+Diese Unterseite dient der Konfiguration Ihrer LED's
 
 Einstellungsname | Wertebereich | Beschreibung
 | --- | --- | --- |
