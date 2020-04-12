@@ -6,6 +6,8 @@ Diese Dokumentation gilt für WLED 0.8.5.
 
 Diese Unterseite bietet Optionen zum Verbinden des ESP mit verschiedenen WiFi / WLAN-Geräten.
 
+Einstellungsname | Wertebereich | Beschreibung
+| --- | --- | --- |
 Netzwerkname | String 0..32 | Der Name (SSID) Ihres Heim-WLAN
 Netzwerkkennwort | String 0..64 | Das Passwort Ihres Heim-WLAN
 Statische IP | 4x 0..256 | Eine optionale statische IPv4-Adresse
