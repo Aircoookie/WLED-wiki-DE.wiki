@@ -7,7 +7,7 @@ Bitte verwenden Sie eine anständige und neutrale Beschreibung, wenn Sie Dinge z
 ## ESP8266 / ESP32-Karten
 
 Name | Chip | Beschreibung
-| --- | --- | --- | - |
+|---|---|---|
 [Wemos D1 mini](https://docs.wemos.cc/en/latest/d1/d1_mini.html) | ESP8266 | Ein erschwingliches ESP8266-Entwicklungsboard. Aircoookies Empfehlung, für WLED. Aktuelle Version: 3.1.0
 [Wemos D1 mini Pro](https://docs.wemos.cc/en/latest/d1/d1_mini_pro.html) | ESP8266 | Eine neuere Entwicklungsplatine mit externem Antennenanschluss. Funktioniert sehr gut mit WLED. Aktuelle Version: 2.0.0
 [NodeMCU](https://github.com/nodemcu/nodemcu-devkit-v1.0) | ESP8266 | Ein weiteres beliebtes ESP8266-Entwicklungsboard. Etwas größer als der D1 und mit vorgelöteten Stiften. Es gibt mehrere Versionen mit geringfügigen Unterschieden, nicht alle wurden getestet.
