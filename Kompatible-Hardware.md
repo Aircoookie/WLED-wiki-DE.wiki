@@ -6,18 +6,18 @@ Bitte verwenden Sie eine anständige und neutrale Beschreibung, wenn Sie Dinge z
 
 ## ESP8266 / ESP32-Karten
 
-Name | Chip | Beschreibung | Kompatibilität
+Name | Chip | Beschreibung
 | --- | --- | --- | - |
-[Wemos D1 mini](https://docs.wemos.cc/en/latest/d1/d1_mini.html) | ESP8266 | Ein erschwingliches ESP8266-Entwicklungsboard. Aircoookies Empfehlung, für WLED. Aktuelle Version: 3.1.0 | ✓
-[Wemos D1 mini Pro](https://docs.wemos.cc/en/latest/d1/d1_mini_pro.html) | ESP8266 | Eine neuere Entwicklungsplatine mit externem Antennenanschluss. Funktioniert sehr gut mit WLED. Aktuelle Version: 2.0.0 | ✓
-[NodeMCU](https://github.com/nodemcu/nodemcu-devkit-v1.0) | ESP8266 | Ein weiteres beliebtes ESP8266-Entwicklungsboard. Etwas größer als der D1 und mit vorgelöteten Stiften. Es gibt mehrere Versionen mit geringfügigen Unterschieden, nicht alle wurden getestet. | ✓
-[Heltec WiFi Kit 8](https://heltec.org/project/wifi-kit-8/) | ESP8266 | Eine weitere Alternative zur ESP8266-Karte. OLED-Display 128X32 Pixel, Ladegerät an Bord. Fast die gleiche Funktionalität und der gleiche Preis wie das Wemos-Board. Plus kann in Projekten mit externen Batterien verwendet werden. | ✓
-ESP-01 | ESP8266 | Eine der ersten und billigsten verfügbaren ESP8266-Karten. ** _ Nicht empfohlen für WLED _ ** (benötigt externen USB / seriellen Chip, Spannungswandler, hat nur 1 MB Flash, so dass bald keine drahtlosen Updates mehr möglich sind) | x
+[Wemos D1 mini](https://docs.wemos.cc/en/latest/d1/d1_mini.html) | ESP8266 | Ein erschwingliches ESP8266-Entwicklungsboard. Aircoookies Empfehlung, für WLED. Aktuelle Version: 3.1.0
+[Wemos D1 mini Pro](https://docs.wemos.cc/en/latest/d1/d1_mini_pro.html) | ESP8266 | Eine neuere Entwicklungsplatine mit externem Antennenanschluss. Funktioniert sehr gut mit WLED. Aktuelle Version: 2.0.0
+[NodeMCU](https://github.com/nodemcu/nodemcu-devkit-v1.0) | ESP8266 | Ein weiteres beliebtes ESP8266-Entwicklungsboard. Etwas größer als der D1 und mit vorgelöteten Stiften. Es gibt mehrere Versionen mit geringfügigen Unterschieden, nicht alle wurden getestet.
+[Heltec WiFi Kit 8](https://heltec.org/project/wifi-kit-8/) | ESP8266 | Eine weitere Alternative zur ESP8266-Karte. OLED-Display 128X32 Pixel, Ladegerät an Bord. Fast die gleiche Funktionalität und der gleiche Preis wie das Wemos-Board. Plus kann in Projekten mit externen Batterien verwendet werden.
+ESP-01 | ESP8266 | Eine der ersten und billigsten verfügbaren ESP8266-Karten. ** _ Nicht empfohlen für WLED _ ** (benötigt externen USB / seriellen Chip, Spannungswandler, hat nur 1 MB Flash, so dass bald keine drahtlosen Updates mehr möglich sind)
 [Shelly RGBW2](https://shelly.cloud/wifi-smart-shelly-rgbw-2/) | ESP8266 | Für "analoge" LED-Verwendung! Läuft mit 12-24VDC. Eine Taste und ein Eingang.
 [H803 WiFi](https://github.com/srg74/WLED/wiki/H803WiFi) | ESP8266 | ESP8266EX-basierter Controller mit Pegelumsetzer im Inneren. Daten-Pin GPIO1 Takt-Pin GPIO14. Getestet mit WS2813 Strip und WLED v0.9.1 Build 2003262.
-[D1 Mini-ESP32](https://acrobotic.com/products/acr-00024) | ESP32 | Ein schönes kompaktes ESP32-Entwicklungsboard. D1 mini kompatibles Layout. | ✓
+[D1 mini-style ESP32](https://acrobotic.com/products/acr-00024) | ESP32 | Ein schönes kompaktes ESP32-Entwicklungsboard. D1 mini kompatibles Layout.
 [ESP32 DevKitC v4](https://www.digikey.com/product-detail/en/espressif-systems/ESP32-DEVKITC-32D/1965-1000-ND/9356990) | ESP32 | Das Original ESP32 Development Board made by Espressif Systems.
-NodeMCU-32s | ESP32 | Das am häufigsten verwendete ESP32-Entwicklungsboard. Funktioniert gut, je nach Karte müssen Sie möglicherweise die "Boot" -Taste drücken, während USB blinkt | ✓
+NodeMCU-32s | ESP32 | Das am häufigsten verwendete ESP32-Entwicklungsboard. Funktioniert gut, je nach Karte müssen Sie möglicherweise die "Boot" -Taste drücken, während USB blinkt.
 [Luminxa v2.2.2](https://luminxa.com/product/luminxa-2-2-2/) | ESP32 | ESP32 Basisplatine mit 12 integrierten WS2812-LEDs (6 auf jeder Seite) + Gyro-Sensor 
 [Merkury MI-BW210-999W](https://www.walmart.com/ip/Merkury-Innovations-A21-Smart-Light-Bulb-75W-Color-LED-2-Pack/669037420) | ESP8285 | Tuya Style WiFi LED, Warmweiß + RGB analoge PWM LEDs. Ich kann nicht bestätigen, dass alle eine analoge PWM-Steuerung verwenden, aber die beiden, die ich gekauft habe, haben dies getan. Es wird berichtet, dass einige ähnliche Lampen den inkompatiblen SM16716-Chip verwenden. Mit Tuya-Convert und einem benutzerdefinierten Wled-Build mit der folgenden analogen Pinbelegung konnte das Flash-System ausgeführt werden: B: 4, G: 5, R: 13, W: 14. Extras deaktiviert, um OTA zu ermöglichen, OTA nur die Möglichkeit gibt es zu flashen, Programmier-Header sind intern nicht verfügbar.  
 ## Nützliche Boards und Addons
