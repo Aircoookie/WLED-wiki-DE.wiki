@@ -53,8 +53,10 @@ Möglicherweise verwenden Sie auch sehr viele LEDs. 750 ist das empfohlene Maxim
 <details>
 <summary>Ich habe einen Bootloop! (LEDs leuchten alle ~ 5 Sekunden auf)</summary>
 
-Bitte öffnen Sie ein Problem oder senden Sie mir eine Nachricht auf Discord, um Ihr Problem zu beheben. In den meisten Fällen wird das Problem durch Löschen des Flashs (Arduino IDE-Kompilierungseinstellung: Flash löschen -> Alle Flash-Inhalte) behoben. Leider werden auch alle Ihre Einstellungen und Voreinstellungen zurückgesetzt. Sie können auch versuchen, das Problem durch Verwendung eines anderen ESP zu beheben. Wenn Sie mit lwip Version 2 kompiliert haben, versuchen Sie stattdessen Version 1.4 Höhere Bandbreite!
-</details>
+<details>
+<summary>Immer noch Verbindungsprobleme/Verbindungsabbruch: Was kann ich noch überprüfen?</summary>
+
+Überprüfen Sie, ob mDNS ein- oder ausgeschaltet ist, und schalten Sie es um: Macht es einen Unterschied? Gleiches gilt für 'NTP'. Gleiches gilt für 'Sync Send'. Überprüfen Sie Ihren Router: Ist Ihr 2,4 GHz auf Band 1: Wenn nicht, versuchen Sie es bitte. Wenn Sie die Möglichkeit haben, einen anderen 8266 zu testen, versuchen Sie es bitte.</details>
 
 ## LED-Probleme
 
