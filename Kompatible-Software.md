@@ -23,7 +23,7 @@ Quellprogramme erzeugen Lichtdaten und streamen sie in Echtzeit an WLED.
 [Hyperion.ng](https://hyperion-project.org/) | Hyperion ist eine Open-Source-Implementierung für Bias oder Ambient Lighting, die Sie möglicherweise von TV-Herstellern kennen. Es unterstützt viele LED-Geräte und Video-Grabber. Unterstützung für WLED über UDPraw an Port 19446 oder E1.31.
 [Hyperion (Classic](https://hyperion-project.org/) | Hyperion ist eine Open-Source-Implementierung für Bias oder Ambient Lighting, die Sie möglicherweise von TV-Herstellern kennen. Es unterstützt viele LED-Geräte und Video-Grabber. Unterstützung für WLED über UDPraw an Port 19446 oder E1.31.
 Enigmalight | Ambilight clone for broadcom based linux receivers. It supports many LED devices. Support for WLED through USB Adalight/Momo. Download in verschiedene Foren nutze die WEB Suchfunktion deines Browsers.
-
+[Q Light Controller+](https://www.qlcplus.org/) | QLC + ist eine kostenlose und plattformübergreifende Software zur Steuerung von DMX- oder analogen Beleuchtungssystemen wie Moving Heads, Dimmern, Scannern usw. QLC + läuft unter Linux, Windows (XP +), MacOS (10.7+) und dem Raspberry Pi. WLED kann mit E1.31 (sACN) verwendet werden. Verwenden Sie die Hauptversion 4, da sich 5 in der Entwicklung befindet.
 
 ## Verschiedene
 
