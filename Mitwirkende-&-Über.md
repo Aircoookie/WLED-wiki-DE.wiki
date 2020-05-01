@@ -1,7 +1,7 @@
 Diese Seite soll die Arbeit aller Menschen ehren, die dazu beigetragen haben, WLED zu dem zu machen, was es heute ist!
 
 ### Direkte Mitwirkende am WLED-Code
-Alle, die Sie auf der Seite der Mitwirkenden sehen, und:
+Alle, die Sie auf der Seite der Mitwirkenden sehen und:
 
 [@debsahu](https://github.com/debsahu) stellte die HomeAssistant-Autodiscovery und viel Hilfe bei PIO zur Verfügung!  
 [@frenck](https://github.com/frenck) hat eine erstaunliche, stabile und funktionsreiche native Integration mit HomeAssistant durchgeführt!  
