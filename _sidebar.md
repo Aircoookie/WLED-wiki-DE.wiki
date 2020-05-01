@@ -10,6 +10,7 @@
 [Voreinstellungen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Voreinstellungen)  
 [Segmente](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Segmente)  
 [Webserver-Seitenverzeichnis](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Unterseiten)  
+[Relais ansteuern](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Steuerung-eines-Relais-mit-WLED) 
 
 ### Schnittstellen
 [Blynk](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Blynk)  
