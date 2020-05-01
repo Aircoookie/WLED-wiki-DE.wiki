@@ -2,6 +2,6 @@ LED-Streifen verbrauchen immer noch Strom, wenn sie scheinbar ausgeschaltet sind
 
 Wenn Sie möchten, dass WLED ein Relais steuert, stellen Sie sicher, dass Sie das richtige Relais kaufen. Überprüfen Sie, welche Spannung Sie von Ihrem Controller liefern können (freier 3-V-Pin, 5-V-Pin usw.), und stellen Sie sicher, dass das Relais für die Steuerung durch die Spannung geeignet ist, die Sie liefern können (3 V, 5 V oder etwas anderes). Beachten Sie, dass einige Relais mit einem Jumper ausgestattet sind, mit dem Sie konfigurieren können, ob das Relais auf High- oder Low-Signal schaltet, um maximale Flexibilität zu erzielen.
 
-[Diese Seite](https://www.geekering.com/?p=187) enthält eine klare Beschreibung der Verwendung einer LEDbirne anstelle eines LED-Streifens. Und anstelle des in dieser Beschreibung erwähnten D1 verwenden Sie mit WLED D6.
+[Diese Seite](https://www.geekering.com/?p=187) enthält eine klare Beschreibung der Verwendung einer LED Birne anstelle eines LED-Streifens. Und anstelle des in dieser Beschreibung erwähnten D1 verwenden Sie mit WLED D6.
 
 Das Standard-WLED-Verhalten besteht darin, D6 einzuschalten (high), wenn die LEDs leuchten, und auszuschalten (low), wenn die LEDs ausgeschaltet sind. Sie kann jedoch mit der RLYMDE-Definition in NbpWrapper.h geändert werden. Viele Relais werden mit Strom versorgt, wenn das Signal LOW ist.
