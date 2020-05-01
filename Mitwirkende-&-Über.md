@@ -12,6 +12,7 @@ Alle, die Sie auf der Seite der Mitwirkenden sehen, und:
 [@ viknet365](https://github.com/viknet365) hat den Meteor-Effekt portiert!  
 [@wiesendaniel](https://github.com/wiesendaniel) hat die Konfiguration für die PlatformIO IDE hinzugefügt!  
 [@YeonV](https://github.com/YeonV) lieferte die erste HomeAssistant MQTT-Lichtkonfiguration!  
+_Diese Liste ist unvollständig._ 
 
 ### Tests, Mitwirkende und Unterstützer
 47 Produkte  
