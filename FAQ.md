@@ -129,7 +129,7 @@ Diese LED kann sehr ablenkend sein. Leider kann es nicht einfach deaktiviert wer
 </details>
 
 <details>
-<summary>Warum ist gpio2/D4 der Standard-LED-Pin??</summary>
+<summary>Warum ist gpio2/D4 der Standard-LED-Pin?</summary>
 
 Obwohl die Pins D1 und D2 normalerweise als die besten GPIO-Pins für ein ESP8266-Projekt angesehen werden, ist D4 in WLED die Standardeinstellung, obwohl es zwei große und einen kleinen Nachteil gibt. Die Hauptnachteile sind die permanent leuchtenden blauen Onboard-LEDs und die Tatsache, dass der Pin-Pegel beim Einschalten hoch sein muss (Pullup), sonst startet der Controller nicht. Ein kleiner Nachteil ist, dass der "Serial1" -Bus nicht verwendet werden kann, dies ist jedoch in den meisten Fällen irrelevant, da der USB/Seriell-Wandler an die andere "Serial" -Schnittstelle angeschlossen ist. Der Grund für die Verwendung dieses Pins liegt in der Verwendung von UART-Hardwaretreibern, die die Stabilität erhöhen und den CPU-Overhead verringern, insbesondere bei größeren Pixelmengen.
 </details>
