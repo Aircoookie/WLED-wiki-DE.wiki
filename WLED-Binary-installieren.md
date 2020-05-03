@@ -48,7 +48,7 @@ Ich würde empfehlen, immer die neueste Version zu verwenden. Bitte verwenden Si
 Binärer Name | Für Geräte
 | --- | --- |
 | WLED_0.x.x_ESP8266.bin | NodeMCU, Wemos D1 mini, ESP-12, alle ESP8266 mit 4 MB Flash. Empfohlen. (Der LEDpin ist in diesem Fall GPIO2.)
-| WLED_0.x.x_ESP32.bin | Alle ESP32-Geräte (versuchen Sie [dies](https://github.com/Aircoookie/WLED/issues/517#issuecomment-571333712), wenn der WLED-AP nach dem Blinken nicht angezeigt wird) |
+| WLED_0.x.x_ESP32.bin | Alle ESP32-Geräte (versuchen Sie [dies](https://github.com/Aircoookie/WLED/issues/517#issuecomment-571333712), wenn der WLED-AP nach dem flashen nicht angezeigt wird) |
 | WLED_0.x.x_ESP8266_1M_ota.bin | ESP-01 (schwarze Platine), die meisten Sonoff-Geräte, ESP8265, alle ESP8266 mit 1 MB Flash. In dieser Binärdatei sind einige Schnittstellen deaktiviert (Alexa, Blynk, Hue-Synchronisierung, Infrarot), damit drahtlose Updates weiterhin funktionieren. |
 | WLED_0.x.x_ESP8266_1M_full.bin | ESP-01 (schwarze Platine), die meisten Sonoff-Geräte, ESP8265, alle ESP8266 mit 1 MB Flash. Diese Binärdatei verfügt über alle Funktionen, drahtlose Updates funktionieren jedoch nicht. |
 | WLED_0.x.x_ESP8266_512k.bin | ESP-01 (blaue Leiterplatte), ältere Sonoff-Geräte, alle ESP8266 mit 512k-Blitz. Schnittstellen (Alexa, Blynk, Hue-Synchronisierung, Infrarot) deaktiviert, keine OTA. Support wird in zukünftigen Versionen nicht möglich sein. |
