@@ -9,7 +9,7 @@ Parameter können hinzugefügt werden, um einige der Variablen zu steuern.
 
 In Verbindung mit einer [Router-Port-Weiterleitung](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Fernzugriff-und-IFTTT) kann dies zur Automatisierung von WLED verwendet werden, beispielsweise über IFTTT.
 
-Fügen Sie nach der Basis-URL / IP einen oder mehrere der folgenden Parameter hinzu, um die Werte zu ändern:
+Fügen Sie nach der Basis-URL/IP einen oder mehrere der folgenden Parameter hinzu, um die Werte zu ändern:
 (Wenn der Parameter unbekannt oder der Wert unzulässig ist, passiert nichts)
 
 ## LED-Steuerung
