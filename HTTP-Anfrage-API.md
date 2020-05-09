@@ -119,6 +119,7 @@ Parameter | Wertebereich | Beschreibung | Seit Version
 &NB= | 0 oder 1 | Cronixie Hintergrundbeleuchtung | 0,4
 &IT | Keine | Einbeziehen des UI-Farbthemas in die API-Antwort | 0.8.2
 &RD= | 0 oder 1 | Echtzeit-UDP umschalten | 0.8.4
+&NP | Keine | Wird mit Voreinstellungen verwendet, um nur im RAM zu speichern und Flash-Verschleiß zu verhindern | 0,10,0
 
 ## XML-Antwort
 Dies ist die XML-Datei, die als Antwort auf jeden API-Aufruf gesendet wird.
