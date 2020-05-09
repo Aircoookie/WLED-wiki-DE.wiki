@@ -1,6 +1,6 @@
 Mit der HTTP-API von WLED können Sie über eine einfache GET-Webanforderung viele Eigenschaften Ihrer Lichter festlegen, sogar mehr als die von der Benutzeroberfläche der Indexseite unterstützte.
 
-_Unsicher, wie all diese API-Sachen funktionieren? Schauen Sie sich [diesen erstaunlichen Leitfaden](https://tynick.com/blog/01-28-2020/controlling-wled-with-raspberry-pi-using-the-wled-api/) von tynick an! _
+_Unsicher, wie all diese API-Sachen funktionieren? Schauen Sie sich [diesen erstaunlichen Leitfaden](https://tynick.com/blog/01-28-2020/controlling-wled-with-raspberry-pi-using-the-wled-api/) von tynick an!_
 
 Das grundlegende URL-Schema lautet: `[ipadress]/win`. Dadurch wird eine XML-Datei mit einigen aktuellen Werten zurückgegeben (siehe unten auf der Seite).
 Parameter können hinzugefügt werden, um einige der Variablen zu steuern.
