@@ -2,10 +2,10 @@ Mit der HTTP-API von WLED können Sie über eine einfache GET-Webanforderung vie
 
 _Unsicher, wie all diese API-Sachen funktionieren? Schauen Sie sich [diesen erstaunlichen Leitfaden](https://tynick.com/blog/01-28-2020/controlling-wled-with-raspberry-pi-using-the-wled-api/) von tynick an! _
 
-Das grundlegende URL-Schema lautet: `[ipadress] / win`. Dadurch wird eine XML-Datei mit einigen aktuellen Werten zurückgegeben (siehe unten auf der Seite).
+Das grundlegende URL-Schema lautet: `[ipadress]/win`. Dadurch wird eine XML-Datei mit einigen aktuellen Werten zurückgegeben (siehe unten auf der Seite).
 Parameter können hinzugefügt werden, um einige der Variablen zu steuern.
-- Beispiel (AP): `192.168.4.1 / win & A = 255` setzt die Helligkeit auf Maximum
-- Beispiel (mdns): `led.local / win & A = 128 & FX = 0` setzt die Helligkeit auf die Hälfte und den Effekt auf Solid
+- Beispiel (AP): `192.168.4.1/win&A=255` setzt die Helligkeit auf Maximum
+- Beispiel (mdns): `led.local/win&A=128&FX=0` setzt die Helligkeit auf die Hälfte und den Effekt auf Solid
 
 In Verbindung mit einer [Router-Port-Weiterleitung](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Fernzugriff-und-IFTTT) kann dies zur Automatisierung von WLED verwendet werden, beispielsweise über IFTTT.
 
