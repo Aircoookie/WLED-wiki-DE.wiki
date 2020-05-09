@@ -11,7 +11,7 @@ Wenn nicht anders angegeben, gelten alle Informationen für die neueste Version 
 [Ich möchte nur WLED verwenden! (Release-Binärdatei installieren)](https://github.com/Aircoookie/WLED-wiki-DE/wiki/WLED-Binary-installieren)
 
 <details>
-<Zusammenfassung>Ich möchte WLED ändern (Arduino IDE einrichten und aus dem Quellcode kompilieren)</Zusammenfassung>
+<summary>Ich möchte WLED ändern (Arduino IDE einrichten und aus dem Quellcode kompilieren)</summary>
 
 - Befolgen Sie eine Anleitung zum Einrichten Ihrer Arduino IDE (ich verwende Version 1.8.9) mit den ESP8266-Bibliotheken.
 Für aktuelle Kompilierungen empfehle ich die neueste Arduino Core Version 2.6.2.
