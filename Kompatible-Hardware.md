@@ -4,6 +4,21 @@ Diese Seite listet einige Hardware und / oder Tools von Drittanbietern auf, die 
 
 Bitte verwenden Sie eine anständige und neutrale Beschreibung, wenn Sie Dinge zu dieser Liste hinzufügen.
 
+## Adressierbare LED Strips
+Type | Stromspannung | Bemerkungen
+|---|---|---|
+WS2812B | 5v |
+WS2813 | 5v | 
+SK6812 | 5v | RGBW
+APA102 | 5v | C/D
+WS2801 | 5v | C/D
+LPD8806 | 5v | C/D
+TM1814 | 12v | RGBW
+WS2811 | 12v | 3-LED Segmente
+WS2815 | 12v | 
+GS8208 | 12v |
+
+
 ## ESP8266 / ESP32-Karten
 
 Name | Chip | Beschreibung
