@@ -20,6 +20,9 @@ Für aktuelle Kompilierungen empfehle ich die neueste Arduino Core Version 2.6.2
 </details>
 
 **3.** Verwenden Sie ein WiFi-Gerät, um mit dem Standardkennwort "wled1234" eine Verbindung zum Zugangspunkt "WLED-AP" herzustellen.
+Sie können diesen QR-Code auch einfach scannen:   
+![](https://i.ibb.co/h2YswXK/WLED-QR-Connect-WB.png)
+
 Gehen Sie in Ihrem Browser zur IP `4.3.2.1`. Sie sollten auch in der Lage sein, den eingebetteten DNS-Server zu verwenden und im Zugriffspunktmodus eine Verbindung zu "wled.me" herzustellen.
 
 **4.** Klicken Sie auf das Zahnradsymbol, um Einstellungen wie das Verbinden des Moduls mit Ihrem Heim-WLAN zu bearbeiten.
