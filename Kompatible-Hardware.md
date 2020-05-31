@@ -35,6 +35,8 @@ ESP-01 | ESP8266 | Eine der ersten und billigsten verfügbaren ESP8266-Karten. *
 NodeMCU-32s | ESP32 | Das am häufigsten verwendete ESP32-Entwicklungsboard. Funktioniert gut, je nach Karte müssen Sie möglicherweise die "Boot" -Taste drücken, während USB blinkt.
 [Luminxa v2.2.2](https://luminxa.com/product/luminxa-2-2-2/) | ESP32 | ESP32 Basisplatine mit 12 integrierten WS2812-LEDs (6 auf jeder Seite) + Gyro-Sensor 
 [Merkury MI-BW210-999W](https://www.walmart.com/ip/Merkury-Innovations-A21-Smart-Light-Bulb-75W-Color-LED-2-Pack/669037420) | ESP8285 | Tuya Style WiFi LED, Warmweiß + RGB analoge PWM LEDs. Ich kann nicht bestätigen, dass alle eine analoge PWM-Steuerung verwenden, aber die beiden, die ich gekauft habe, haben dies getan. Es wird berichtet, dass einige ähnliche Lampen den inkompatiblen SM16716-Chip verwenden. Mit Tuya-Convert und einem benutzerdefinierten Wled-Build mit der folgenden analogen Pinbelegung konnte das Flash-System ausgeführt werden: B: 4, G: 5, R: 13, W: 14. Extras deaktiviert, um OTA zu ermöglichen, OTA nur die Möglichkeit gibt es zu flashen, Programmier-Header sind intern nicht verfügbar.  
+[Adafruit Feather Huzzah](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266) | ESP8266 | Allzweck-ESP8266-Karte mit USB, Batterieanschluss usw.
+
 ## Nützliche Boards und Addons
 
 Name | Beschreibung
