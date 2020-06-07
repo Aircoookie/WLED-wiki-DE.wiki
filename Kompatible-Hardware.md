@@ -46,6 +46,14 @@ Name | Beschreibung
 [WLED wasserdichter Controller mit externer Antenne](https://github.com/srg74/Controller-for-WLED-firmware) | DIY-Board für den dauerhaften Einsatz im Freien und für eine Wi-Fi-Verbindung mit größerer Reichweite. Keine SMD-Komponenten bedeuten für Heimwerker ein einfacheres Löten. 100% kompatibel mit WLED-Projekt. Pegelumsetzer, Sicherung für LED-Streifen, rücksetzbare Sicherung für Wi-Fi-Modul, freiliegende I2C-Schnittstelle für Anzeige oder Sensoren, Relais für Energieeinsparung und Temperatursensor. Aufbauend auf dem ESP-07S-Modul.
 [Wemos D1 mini Level Shifter Shield](https://www.tindie.com/products/jasoncoon/wemos-d1-mini-esp8266-level-shifter-mini-shield/) | Ein Level Shifter Shield (74HCT125) - by Evil Genius Labs LLC.
 
+## Levelshifter
+
+Name | Description
+|---|---|
+SN74AHCT125N | Aircoookies empfohlener Levelshifter. Wird auf dem QuinLed Dig-Uno und verwendet <a href="https://github.com/srg74/WLED-wemos-shield">WLED Wemos shield</a>.
+SN74HCT125N | Langsamere, billigere Version. Funktioniert genauso gut für WS2812, wird jedoch für APA102 nicht empfohlen.
+TXS0102 | Ein bidirektionaler Levelshifter, der gut mit WLED zusammenarbeitet.
+
 ## USB/TTL Adapter
 
 Name | Description
