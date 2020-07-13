@@ -1,0 +1,1 @@
+https://github.com/Aircoookie/WLED/wiki/Installation-using-the-official-GUI-tool-(ESP8266)
