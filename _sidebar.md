@@ -33,6 +33,8 @@
 [Sicherheit](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Sicherheit)  
 
 ### Links
+[Youtube Channel](https://www.youtube.com/channel/UCHS8O5XQiLAxC_1XX4o4dDQ)   
 [Android App](https://play.google.com/store/apps/details?id=com.aircoookie.WLED)  
+[iOS app](https://apps.apple.com/us/app/wled/id1475695033)
 [Binärdateien und Releases](https://github.com/Aircoookie/WLED/releases)  
 [Mitwirkende und Credits](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Mitwirkende-&-Über)  
