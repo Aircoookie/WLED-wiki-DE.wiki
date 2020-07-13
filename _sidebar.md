@@ -15,7 +15,7 @@
 ### Schnittstellen
 [Blynk](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Blynk)  
 [DMX-Ausgabe](https://github.com/Aircoookie/WLED-wiki-DE/wiki/DMX-Ausgabe)  
-[E1.31 (DMX)](https://github.com/Aircoookie/WLED-wiki-DE/wiki/E1.31-DMX)  
+[E1.31 (DMX) / Art-Net](https://github.com/Aircoookie/WLED-wiki-DE/wiki/E1.31-DMX)  
 [UDP Echtzeit](https://github.com/Aircoookie/WLED-wiki-DE/wiki/UDP-Echtzeit-Steuerung)  
 [HTTP Anfrage API](https://github.com/Aircoookie/WLED-wiki-DE/wiki/HTTP-Anfrage-API)  
 [Infrarot](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Infrarotsteuerung)  
