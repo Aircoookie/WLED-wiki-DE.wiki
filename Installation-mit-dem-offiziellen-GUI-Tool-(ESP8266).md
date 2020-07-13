@@ -28,7 +28,7 @@ Jetzt öffnet sich ein neues Fenster.
 - BAUD kann auf eingestellt werden `921600`
 - Stellen Sie sicher, dass alles wie auf den beiden Bildern unten aussieht
 <br><img src="https://i.ibb.co/1qk16XL/esptool.png" width="33%">
-- _(optional)_ klicken auf **ERASE** um den gesamten Flash-Chip zu löschen
+- _(optional)_ auf **ERASE** klicken um den gesamten Flash-Chip zu löschen
 - klicke auf `START`
 
 Jetzt wird die Firmware auf das ESP geflasht. Wenn das Flashen der Firmware erfolgreich war, sehen Sie Folgendes: <img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/images/ESP8266%20DownloadTool_finish.png" width="50px">. Starten Sie zum Schluss Ihr Board neu.
