@@ -1,5 +1,5 @@
 ## 1. Herunterladen der Firmware-Bin-Datei
-Sie finden vorkompilierte .bin-Dateien auf der <a href="../releases">release page</a>. Stellen Sie sicher, dass Sie die neueste Version herunterladen. Diese Datei sieht ungefähr so ​​aus:
+Sie finden vorkompilierte .bin-Dateien auf der [Release Seite](https://github.com/Aircoookie/WLED/releases). Stellen Sie sicher, dass Sie die neueste Version herunterladen. Diese Datei sieht ungefähr so ​​aus:
 
 `WLED_[...]_ESP[...].bin`
 
