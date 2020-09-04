@@ -31,6 +31,15 @@ Gehen Sie in Ihrem Browser zur IP `4.3.2.1`. Sie sollten auch in der Lage sein, 
 
 **5.** Überprüfen Sie in Ihrer Router-Geräteliste die IP-Adresse des WLED-Geräts in Ihrem lokalen Netzwerk. Verwenden Sie zur einfacheren Erkennung die WLED-App! Viel Spaß mit der Software!
 
+### Default GPIO Usage:
+Device | GPIO | Notes
+|---|---|---|
+LED Data | 2 |
+LED Clock | 0 | When used
+Button | 0 | Not used when using Clock line
+IR Remote| 4 |
+Relay | 12 |
+
 ### Einstellungen kompilieren:
 ESP8266:
 - Arduino Core v2.6.3
