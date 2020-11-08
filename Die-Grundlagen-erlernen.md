@@ -34,6 +34,6 @@ Keine Sorge, wir haben einige hilfreiche Links für Sie zusammengestellt, damit 
 [Löt-Tutorial Teil 2](https://www.youtube.com/watch?v=fYz5nIHH0iY) | EEVblog | Video (34:05) | Ausführliches Tutorial zum Löten, siehe Teile 1 und 3 für weitere Informationen)
 [Spannungsabfallrechner](https://www.rapidtables.com/calc/wire/voltage-drop-calculator.html) | | Tool | |
 [Ein weiterer Spannungsabfallrechner](https://www.calculator.net/voltage-drop-calculator.html) | | Tool | |
-[Pixel/Bullet Spannungsabfallrechner(http://spikerlights.com/calcpower.aspx) | | Tool |5 and 12V|
-[Kombinierter Drahtstärkenrechner(https://www.wirebarn.com/Combined-Wire-Gauge-Calculator_ep_42.html) | | Tool | |
+[Pixel/Bullet Spannungsabfallrechner](http://spikerlights.com/calcpower.aspx) | | Tool |5 and 12V|
+[Kombinierter Drahtstärkenrechner](https://www.wirebarn.com/Combined-Wire-Gauge-Calculator_ep_42.html) | | Tool | |
 _Fügen Sie nach Bedarf weitere Kategorien hinzu :)_
