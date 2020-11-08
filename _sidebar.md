@@ -3,7 +3,7 @@
 [FAQ](https://github.com/Aircoookie/WLED-wiki-DE/wiki/FAQ)  
 [Schnellstart](https://github.com/Aircoookie/WLED-wiki-DE/wiki)  
 [Einstellungen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Einstellungen)  
-[Tutorials & Ressourcen](https://github.com/Aircoookie/WLED/WLED-wiki-DE/Die-Grundlagen-erlernen)  
+[Tutorials & Ressourcen](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Die-Grundlagen-erlernen)  
 
 ### Eigenschaften
 [Liste der Effekte und Paletten](https://github.com/Aircoookie/WLED-wiki-DE/wiki/Liste-der-Effekte-und-Paletten)  
