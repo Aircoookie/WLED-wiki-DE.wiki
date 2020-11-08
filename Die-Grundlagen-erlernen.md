@@ -20,7 +20,7 @@ Keine Sorge, wir haben einige hilfreiche Links für Sie zusammengestellt, damit 
 | Ressource | Hersteller | Type | Info
 | --- | --- | --- | --- |
 [Adafruit NeoPixel Überguide](https://learn.adafruit.com/adafruit-neopixel-uberguide) | Adafruit | Artikel | Alles, was auf einen Blick wichtig ist. *Sehr empfehlenswert für Neulinge bei digitalen LEDs*
-[Stromverbrauch der digitalen LED](https://quinled.info/2020/03/12/digital-led-power-usage/) | Quindor | Article/Spreadsheet/Video | Hilft Ihnen bei der Planung des Stromverbrauchs Ihrer Installation
+[Stromverbrauch der digitalen LED](https://quinled.info/2020/03/12/digital-led-power-usage/) | Quindor | Artikel/Tabelle/Video | Hilft Ihnen bei der Planung des Stromverbrauchs Ihrer Installation
 [Leistungsberechnung und Einspeisungs-Live-Stream](https://quinled.info/2020/09/26/power-injection-livestream/) | Quindor | Video (2:24:52) | Tonnenweise tolle Fragen und Antworten. Live-Berechnungen, Zeichnungen, 5V gegen 12V, Streifenvergleiche usw.
 [Unterschied zwischen LED-Streifentypen](https://www.youtube.com/watch?v=QnvircC22hU) | The Hook Up | Video (14:41) | Was ist der beste LED-Streifen für Ihr Projekt?
 [7 Häufige LED-Streifenfehler und wie man sie vermeidet](https://www.youtube.com/watch?v=Fu4qZW0pQm4) | The Hook Up | Video (12:14) | Machen Sie Ihr Projekt viel besser!
