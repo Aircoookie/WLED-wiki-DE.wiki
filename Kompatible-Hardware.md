@@ -41,6 +41,7 @@ NodeMCU-32s | ESP32 | Das am häufigsten verwendete ESP32-Entwicklungsboard. Fun
 
 Name | Beschreibung
 |---|---|
+[Einfaches WLED Controller](https://github.com/wladwnt/wled) | Sehr einfaches WLED Controller Board zum Selberlöten, nur notwendigen Komponenten, Option für 5V/12V LEDs. Einfach zum Löten (keine SMD Bauteile). Viele erklärende Bidler.
 [QuinLED Dig-Uno](https://quinled.info/2018/09/15/quinled-dig-uno/) | DIY Board für digitales LED-Betrieb. Integrierter Pegelumsetzer, Temperatursensoroption, 12-V-Kompatibilität, Pull-Up / Down-GPIO und Sicherheitsfunktionen. Funktioniert mit Wemos D1 Mini und ESP32-Karten im D1-Stil.
 [WLED Wemos shield](https://github.com/srg74/WLED-wemos-shield) | DIY Board 100% kompatibel mit WLED Projekt. Integrierter Pegelumsetzer, Sicherung für LED-Streifen, rücksetzbare Sicherung für Entwicklungsplatine, freiliegende I2C-Schnittstelle für Anzeige oder Sensoren, Relais für Energieeinsparung und Temperatursensor. Funktioniert mit Wemos D1 Mini und ESP32-Karten im D1-Stil.
 [WLED wasserdichter Controller mit externer Antenne](https://github.com/srg74/Controller-for-WLED-firmware) | DIY-Board für den dauerhaften Einsatz im Freien und für eine Wi-Fi-Verbindung mit größerer Reichweite. Keine SMD-Komponenten bedeuten für Heimwerker ein einfacheres Löten. 100% kompatibel mit WLED-Projekt. Pegelumsetzer, Sicherung für LED-Streifen, rücksetzbare Sicherung für Wi-Fi-Modul, freiliegende I2C-Schnittstelle für Anzeige oder Sensoren, Relais für Energieeinsparung und Temperatursensor. Aufbauend auf dem ESP-07S-Modul.
