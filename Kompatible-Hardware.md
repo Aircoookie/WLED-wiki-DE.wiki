@@ -61,3 +61,4 @@ TXS0102 | Ein bidirektionaler Levelshifter, der gut mit WLED zusammenarbeitet.
 Name | Description
 |---|---|
 [CH340](https://www.aliexpress.com/item/32761423124.html) | CH340-Modul anstelle von CP2102, PL2303 oder FTDI / FTDT. Der CH340 kann je nach Kartentyp mehr Strom liefern, der während des Flash-Vorgangs benötigt wird. Das Timing ist auch viel stabiler. **Für Karten mit integriertem USB / TTL-Adapter wird dies NICHT benötigt**
+[CH340](https://wled.shop/produkt/ch340g-ttl-konverter-adapter/) | Lieferung aus DE, wenns mal schnell gehen muss.
